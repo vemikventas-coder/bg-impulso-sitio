@@ -1,6 +1,6 @@
 <!-- BG Impulso Digital v11 · 2026-12-04 -->
 <link rel="preconnect" href="https://vemikventas-coder.github.io"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxoHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0fSuJk4.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/sofiasanscondensed/v6/r05EGKVS5aVKd567NYXawnFKJaTtoAuLnIcIptE.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/sofiasans/v20/Yq6R-LCVXSLy9uPBwlATrOF6kg.woff2">
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;800&family=Sofia+Sans+Condensed:wght@500;700;800&family=Sofia+Sans+Extra+Condensed:wght@800;900&display=swap" rel="stylesheet"><link href="https://vemikventas-coder.github.io/bg-impulso-sitio/bg.css?v=mx9fqtpt" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;800&family=Sofia+Sans+Condensed:wght@500;700;800&family=Sofia+Sans+Extra+Condensed:wght@800;900&display=swap" rel="stylesheet"><link href="https://vemikventas-coder.github.io/bg-impulso-sitio/bg.css?v=mx9gjt4s" rel="stylesheet">
 <style>body:has(#bg-app){background:#ff4438!important;margin:0!important}body:has(#bg-app) :is(header,nav,footer):not(#bg-app *),body:has(#bg-app) :is(.jw-header,.jw-footer,.jw-menu,.jw-mobile-menu,.jw-mobile-header,.jw-breadcrumbs,#header,#footer){display:none!important}body:has(#bg-app) .jw-element:not(:has(#bg-app)):not(#bg-app *){display:none!important}body:has(#bg-app) :is(.jw-content,.jw-strip__content,.jw-strip__content-container,.jw-section,.jw-element-html,.jw-html-wrapper){max-width:none!important;width:100%!important;padding:0!important;margin:0!important;overflow:visible!important}body:has(#bg-app) .jw-element-html>div{margin:0!important;padding:0!important}body:has(#bg-app) .crisp-client,body:has(#bg-app) #crisp-chatbox,body:has(#bg-app) a[href="#top"]:not(#bg-app *){display:none!important}body.bg-pagina{background:#ff4438!important;margin:0!important}body.bg-pagina :is(header,nav,footer):not(#bg-app *),body.bg-pagina :is(.jw-header,.jw-footer,.jw-menu,.jw-mobile-menu,.jw-mobile-header,.jw-breadcrumbs,#header,#footer){display:none!important}body.bg-pagina :is(.jw-content,.jw-strip__content,.jw-strip__content-container,.jw-section,.jw-element-html,.jw-html-wrapper){max-width:none!important;width:100%!important;padding:0!important;margin:0!important;overflow:visible!important}body.bg-pagina .jw-element-html>div{margin:0!important;padding:0!important}body.bg-pagina .crisp-client,body.bg-pagina #crisp-chatbox,body.bg-pagina a[href="#top"]:not(#bg-app *){display:none!important}</style>
 <div id="bg-app" data-bg-wa="525637093090" data-bg-iva="con">
 <!-- 00-barra.mjs -->
@@ -1136,6 +1136,7 @@
         <dl class="bg-planes__datos">
           <div><dt class="bg-rotulo">Entrega</dt><dd><span class="bg-planes__dato">1 semana</span></dd></div>
           <div><dt class="bg-rotulo">Renovación anual</dt><dd><span class="bg-precio bg-precio--chico" data-bg-precio="1500"><span class="bg-precio__num"><b data-bg-precio-num>$1,740</b> <small>al año</small></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span><span class="bg-precio__desglose" data-bg-precio-desglose>$1,500 + $240 de IVA</span></span></dd></div>
+          <div class="bg-planes__pago"><dt class="bg-rotulo">Pago</dt><dd><span class="bg-planes__dato">100 % para empezar</span></dd></div>
         </dl>
       </div>
       <figure class="bg-planes__ref">
@@ -1164,6 +1165,7 @@
         <dl class="bg-planes__datos">
           <div><dt class="bg-rotulo">Entrega</dt><dd><span class="bg-planes__dato">2 semanas</span></dd></div>
           <div><dt class="bg-rotulo">Renovación anual</dt><dd><span class="bg-precio bg-precio--chico" data-bg-precio="4000"><span class="bg-precio__num"><b data-bg-precio-num>$4,640</b> <small>al año</small></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span><span class="bg-precio__desglose" data-bg-precio-desglose>$4,000 + $640 de IVA</span></span></dd></div>
+          <div class="bg-planes__pago"><dt class="bg-rotulo">Pago</dt><dd><span class="bg-planes__dato">100 % para empezar</span></dd></div>
         </dl>
       </div>
       <figure class="bg-planes__ref">
@@ -1192,6 +1194,7 @@
         <dl class="bg-planes__datos">
           <div><dt class="bg-rotulo">Entrega</dt><dd><span class="bg-planes__dato">2 semanas</span></dd></div>
           <div><dt class="bg-rotulo">Renovación anual</dt><dd><span class="bg-precio bg-precio--chico" data-bg-precio="6000"><span class="bg-precio__num"><b data-bg-precio-num>$6,960</b> <small>al año</small></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span><span class="bg-precio__desglose" data-bg-precio-desglose>$6,000 + $960 de IVA</span></span></dd></div>
+          <div class="bg-planes__pago"><dt class="bg-rotulo">Pago</dt><dd><span class="bg-planes__dato">100 % para empezar</span></dd></div>
         </dl>
       </div>
       <figure class="bg-planes__ref">
@@ -1220,6 +1223,7 @@
         <dl class="bg-planes__datos">
           <div><dt class="bg-rotulo">Entrega</dt><dd><span class="bg-planes__dato">Hasta 1 mes</span></dd></div>
           <div><dt class="bg-rotulo">Renovación anual</dt><dd><span class="bg-precio bg-precio--chico" data-bg-precio="7000"><span class="bg-precio__num"><b data-bg-precio-num>$8,120</b> <small>al año</small></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span><span class="bg-precio__desglose" data-bg-precio-desglose>$7,000 + $1,120 de IVA</span></span></dd></div>
+          <div class="bg-planes__pago"><dt class="bg-rotulo">Pago</dt><dd><span class="bg-planes__dato">50 % para empezar y 50 % al aprobar</span></dd></div>
         </dl>
       </div>
       <figure class="bg-planes__ref">
@@ -1248,6 +1252,7 @@
         <dl class="bg-planes__datos">
           <div><dt class="bg-rotulo">Entrega</dt><dd><span class="bg-planes__dato">Por etapas, con fechas en tu cotización</span></dd></div>
           <div><dt class="bg-rotulo">Renovación anual</dt><dd><span class="bg-planes__dato">Se indica en tu cotización</span></dd></div>
+          <div class="bg-planes__pago"><dt class="bg-rotulo">Pago</dt><dd><span class="bg-planes__dato">50 % para empezar y 50 % al aprobar</span></dd></div>
         </dl>
       </div>
       <figure class="bg-planes__ref">
@@ -1280,7 +1285,7 @@
     <div class="bg-planes__terminos">
       <h3 class="bg-sub">En los cinco planes</h3>
       <dl class="bg-planes__regla">
-        <div><dt class="bg-sub">Pago</dt><dd>50&nbsp;% para empezar y 50&nbsp;% cuando apruebas, antes de publicar.</dd></div>
+        <div><dt class="bg-sub">Pago</dt><dd>Despega, Destaca y Consolida: 100&nbsp;% para empezar. Escala y Lidera: 50&nbsp;% para empezar y 50&nbsp;% cuando apruebas, antes de publicar.</dd></div>
         <div><dt class="bg-sub">Ajustes</dt><dd>Incluye dos rondas de ajustes. Los cambios adicionales se cotizan aparte.</dd></div>
         <div><dt class="bg-sub">Factura</dt><dd>Emitimos factura (CFDI).</dd></div>
         <div><dt class="bg-sub">Renovación</dt><dd>La renovación anual de plataforma y dominio se paga a partir del segundo año.</dd></div>
@@ -1297,6 +1302,7 @@
           <tbody role="rowgroup">
             <tr role="row"><th class="bg-rotulo" scope="row" role="rowheader">Para</th><td role="cell" data-plan="BG Despega">Tu primera página</td><td role="cell" data-plan="BG Destaca">Tu negocio con dominio propio</td><td role="cell" data-plan="BG Consolida">Un sitio completo para tu empresa</td><td role="cell" data-plan="BG Escala">Tu catálogo en línea, listo para cotizar</td><td role="cell" data-plan="BG Lidera">Tienda grande o portal a la medida</td></tr>
             <tr role="row"><th class="bg-rotulo" scope="row" role="rowheader">Precio</th><td role="cell" data-plan="BG Despega"><span class="bg-precio bg-precio--chico" data-bg-precio="2500"><span class="bg-precio__num"><b data-bg-precio-num>$2,900</b></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span></span></td><td role="cell" data-plan="BG Destaca"><span class="bg-precio bg-precio--chico" data-bg-precio="6000"><span class="bg-precio__num"><b data-bg-precio-num>$6,960</b></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span></span></td><td role="cell" data-plan="BG Consolida"><span class="bg-precio bg-precio--chico" data-bg-precio="11000"><span class="bg-precio__num"><b data-bg-precio-num>$12,760</b></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span></span></td><td role="cell" data-plan="BG Escala"><span class="bg-precio bg-precio--chico" data-bg-precio="27500" data-bg-desde><span class="bg-precio__num"><small>Desde</small> <b data-bg-precio-num>$31,900</b></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span></span></td><td role="cell" data-plan="BG Lidera"><span class="bg-precio bg-precio--chico" data-bg-precio="60000" data-bg-desde><span class="bg-precio__num"><small>Desde</small> <b data-bg-precio-num>$69,600</b></span><span class="bg-precio__nota" data-bg-precio-nota>con IVA incluido</span></span></td></tr>
+            <tr role="row"><th class="bg-rotulo" scope="row" role="rowheader">Pago</th><td role="cell" data-plan="BG Despega">100 % para empezar</td><td role="cell" data-plan="BG Destaca">100 % para empezar</td><td role="cell" data-plan="BG Consolida">100 % para empezar</td><td role="cell" data-plan="BG Escala">50 % para empezar y 50 % al aprobar</td><td role="cell" data-plan="BG Lidera">50 % para empezar y 50 % al aprobar</td></tr>
             <tr role="row"><th class="bg-rotulo" scope="row" role="rowheader">Entrega</th><td role="cell" data-plan="BG Despega">1 semana</td><td role="cell" data-plan="BG Destaca">2 semanas</td><td role="cell" data-plan="BG Consolida">2 semanas</td><td role="cell" data-plan="BG Escala">Hasta 1 mes</td><td role="cell" data-plan="BG Lidera">Por etapas, con fechas en tu cotización</td></tr>
             <tr role="row"><th class="bg-rotulo" scope="row" role="rowheader">Tamaño</th><td role="cell" data-plan="BG Despega">Una página de hasta 5 bloques</td><td role="cell" data-plan="BG Destaca">Una página de hasta 8 bloques</td><td role="cell" data-plan="BG Consolida">Hasta 5 páginas</td><td role="cell" data-plan="BG Escala">Hasta 8 páginas y 6 categorías</td><td role="cell" data-plan="BG Lidera">Tienda con miles de productos, carrito, pagos y envíos</td></tr>
             <tr role="row"><th class="bg-rotulo" scope="row" role="rowheader">Catálogo</th><td role="cell" data-plan="BG Despega">Hasta 6 servicios o productos</td><td role="cell" data-plan="BG Destaca">Hasta 12 servicios o productos</td><td role="cell" data-plan="BG Consolida">Hasta 15 servicios o productos</td><td role="cell" data-plan="BG Escala">Carga inicial de hasta 40 productos con ficha</td><td role="cell" data-plan="BG Lidera">Carga masiva y orden de tu catálogo</td></tr>
@@ -1461,9 +1467,9 @@
         <li class="bg-equipo__paso bg-equipo__paso--plazo" style="--i:2" data-bg-ver>
           <div class="bg-equipo__ficha">
             <span class="bg-equipo__globo" aria-hidden="true">3</span>
-            <h3 class="bg-sub bg-equipo__paso-t">Anticipo y construcción</h3>
-            <p class="bg-equipo__paso-x">Con el 50 % arrancamos. Te mostramos avances en una vista previa.</p>
-            <p class="bg-equipo__pago"><span class="bg-sello">50 % para empezar</span></p>
+            <h3 class="bg-sub bg-equipo__paso-t">Pago y construcción</h3>
+            <p class="bg-equipo__paso-x">Arrancamos con el 100 % en Despega, Destaca y Consolida, o con el 50 % en Escala y Lidera. Te mostramos avances en una vista previa.</p>
+            <p class="bg-equipo__pago"><span class="bg-sello">100 % o 50 %</span></p>
           </div>
           <p class="bg-rotulo bg-equipo__tramo"><i aria-hidden="true"></i><span>Según tu plan</span><i aria-hidden="true"></i></p>
         </li>
@@ -1480,8 +1486,8 @@
           <div class="bg-equipo__ficha">
             <span class="bg-equipo__globo" aria-hidden="true">5</span>
             <h3 class="bg-sub bg-equipo__paso-t">Publicación y factura</h3>
-            <p class="bg-equipo__paso-x">Apruebas, liquidas y publicamos. Recibes tu factura.</p>
-            <p class="bg-equipo__pago"><span class="bg-sello">50 % cuando apruebas</span></p>
+            <p class="bg-equipo__paso-x">Apruebas y publicamos. En Escala y Lidera liquidas el otro 50 %. Recibes tu factura.</p>
+            <p class="bg-equipo__pago"><span class="bg-sello">50 % restante</span></p>
           </div>
           <p class="bg-rotulo bg-equipo__tramo"><i aria-hidden="true"></i><span>Entrega</span><i aria-hidden="true"></i></p>
         </li>
@@ -1560,7 +1566,7 @@
         </details>
         <details class="bg-cierre__duda">
           <summary><h3 class="bg-sub bg-cierre__duda-t">¿Cómo se paga?</h3><span class="bg-cierre__signo" aria-hidden="true"><svg class="bg-ico" viewBox="0 0 64 64" focusable="false"><path d="M10 32h44" stroke="currentColor" stroke-width="8" fill="none"/><path class="bg-cierre__signo-v" d="M32 10v44" stroke="currentColor" stroke-width="8" fill="none"/></svg></span></summary>
-          <div class="bg-cierre__resp"><p class="bg-texto">50 % para empezar y 50 % cuando apruebas la vista previa, antes de publicar. Los proyectos grandes pueden dividirse en etapas.</p></div>
+          <div class="bg-cierre__resp"><p class="bg-texto">Despega, Destaca y Consolida se pagan al 100 % para empezar. Escala y Lidera: 50 % para empezar y 50 % cuando apruebas la vista previa, antes de publicar. Los proyectos grandes pueden dividirse en etapas.</p></div>
         </details>
         <details class="bg-cierre__duda">
           <summary><h3 class="bg-sub bg-cierre__duda-t">¿Qué necesito entregar?</h3><span class="bg-cierre__signo" aria-hidden="true"><svg class="bg-ico" viewBox="0 0 64 64" focusable="false"><path d="M10 32h44" stroke="currentColor" stroke-width="8" fill="none"/><path class="bg-cierre__signo-v" d="M32 10v44" stroke="currentColor" stroke-width="8" fill="none"/></svg></span></summary>
@@ -1618,4 +1624,4 @@
   <p class="bg-lamina__sello" aria-hidden="true"><b>L-10</b><span>Cierre</span></p>
 </section>
 </div>
-<script src="https://vemikventas-coder.github.io/bg-impulso-sitio/bg.js?v=mx9fqtpt" defer></script>
+<script src="https://vemikventas-coder.github.io/bg-impulso-sitio/bg.js?v=mx9gjt4s" defer></script>

@@ -1034,6 +1034,7 @@ html:has(#bg-app){scrollbar-color:#101113 #ff4438; scroll-behavior:smooth; scrol
 #bg-app .bg-planes__datos{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); margin-top:6.4px}
 #bg-app .bg-planes__datos > div{display:grid; align-content:start; gap:.5em; padding-right:.9em}
 #bg-app .bg-planes__datos > div + div{padding:0 0 0 .9em; border-left:1.5px solid var(--tinta)}
+#bg-app .bg-planes__datos > .bg-planes__pago{grid-column:1 / -1; margin-top:.9em; padding:.9em 0 0; border-left:0; border-top:1.5px solid var(--tinta)}
 #bg-app .bg-planes__dato{font:800 clamp(18.4px,1.5vw,22.4px)/1.2 var(--f-texto); text-wrap:balance}
 #bg-app .bg-planes__ref{display:grid; align-content:start; gap:clamp(16px,1.6vw,22px); padding:clamp(22px,3vw,42px) var(--pad) clamp(26px,3vw,42px); border-top:1.5px solid var(--tinta)}
 #bg-app .bg-planes__ref-img{position:relative; display:block}
