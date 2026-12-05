@@ -8,6 +8,7 @@ body:has(#esp-app) .jw-strip-root>.jw-strip:not(:has(#esp-app)){display:none!imp
 body:has(#esp-app) .jw-strip:has(#esp-app),body:has(#esp-app) .jw-strip:has(#esp-app)>.jw-strip__content-container,body:has(#esp-app) .jw-strip:has(#esp-app) .jw-strip__content,body:has(#esp-app) .jw-strip:has(#esp-app) .jw-html-wrapper,body:has(#esp-app) .jw-strip:has(#esp-app) .jw-element{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;overflow:visible!important}
 body:has(#esp-app) main:not(#esp-app main),body:has(#esp-app) .jw-body,body:has(#esp-app) .main-content,body:has(#esp-app) .jw-content,body:has(#esp-app) .jw-section{margin:0!important;padding:0!important;max-width:none!important;overflow:visible!important}
 #esp-app :is(h1,h2,h3,h4)::after{content:none!important;display:none!important}
+#esp-app :is(h1,h2,h3,h4){font-family:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif!important}
 #esp-app :is(h1,h2,h3,h4,p,a,span,b,small,strong,label,button,input,select,textarea){letter-spacing:inherit}
 #esp-app div{max-width:none}
 #esp-app .aviso-maqueta{background:#0b0f1f;color:#fff;font:600 14px/1.4 'Instrument Sans',system-ui,sans-serif;text-align:center;padding:9px 16px}
