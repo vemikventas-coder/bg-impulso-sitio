@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espuma Mayoreo Limpieza</title>
+<meta name="description" content="Materias primas y productos de limpieza a mayoreo: suavizantes, limpiadores, desengrasantes, jabones y cloro por garrafa y por tambo. 3 sucursales. Pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/h-vertido.webp">
+<style>
+/* VOICE  distribuidor de mayoreo con fuerza de marca: directo, industrial, que invita a comprar
+   IDEA   la bodega y su catálogo: fotos reales de garrafas, tambos y líquidos, rótulos grandes como los de un almacén
+   PICTURE mosaico de fotos en la portada (vertido de materia prima, garrafas, botellas) con sello giratorio de mayoreo
+   COLOUR azul eléctrico #1244ff, tinta #07123d, amarillo #ffd43b de acento; blanco y gris papel en el catálogo
+   TYPE   Big Shoulders Display 900 en mayúsculas para rótulos + Instrument Sans para texto
+   LAYOUT laptop: rótulo y botones a la izquierda, mosaico a la derecha, cinta amarilla al pie; celular: rótulo, mosaico, botones */
+:root{color-scheme:light;--tinta:#07123d;--azul:#1244ff;--sol:#ffd43b;--papel:#f2f4f9;--linea:#dbe0ec;--gris:#4a5576;--d:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.55 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+.dsp{font-family:var(--d);font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.005em;text-wrap:balance}
+h2.dsp{font-size:clamp(46px,6.2vw,96px)}
+.wrap{max-width:1280px;margin:0 auto}
+.band{padding-block:clamp(56px,7vw,112px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.lead{color:var(--gris);max-width:60ch;margin-top:18px;font-size:clamp(17px,1.3vw,19px)}
+.muestra{font-size:14px;color:var(--gris);margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:6px;border:0;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .15s,background .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.sol{background:var(--sol);color:var(--tinta)}
+.sol:hover{background:#ffe170}
+.azul{background:var(--azul);color:#fff}
+.azul:hover{background:#0a33d6}
+.tin{background:var(--tinta);color:#fff}
+.tin:hover{background:#13226a}
+.lin{border:2px solid rgba(255,255,255,.7);color:#fff;background:transparent}
+.lin:hover{background:#fff;color:var(--tinta)}
+.lt{border:2px solid var(--tinta);color:var(--tinta);background:transparent}
+.lt:hover{background:var(--tinta);color:#fff}
+/* barra */
+.nav{position:sticky;top:0;z-index:40;background:var(--tinta);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:68px;padding-inline:max(4vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo svg{width:38px;height:38px}
+.logo b{font:900 30px/1 var(--d);text-transform:uppercase;letter-spacing:.01em}
+.logo small{display:block;font-size:13px;opacity:.75;font-weight:500;margin-top:2px}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{padding:10px 14px;text-decoration:none;font-weight:600;font-size:15px;border-radius:6px}
+.links a:hover{background:rgba(255,255,255,.1)}
+.pedbtn{min-height:46px;padding:0 18px}
+.cnt{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 7px;border-radius:99px;background:var(--tinta);color:#fff;font-size:14px}
+/* portada */
+.hero{background:var(--azul);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -20% -40% 30%;height:80%;background:radial-gradient(closest-side,rgba(255,255,255,.18),rgba(255,255,255,0));pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-areas:"txt" "mos" "acc";gap:26px;padding:clamp(28px,4vw,56px) max(4vw,16px) clamp(32px,4vw,56px)}
+.txt{grid-area:txt}
+.hero h1{font-size:clamp(52px,6vw,94px)}
+.ft.b figcaption{top:12px;bottom:auto}
+.hero .lead{color:rgba(255,255,255,.9)}
+.acc{grid-area:acc;display:grid;gap:26px;align-content:start}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid rgba(255,255,255,.3)}
+.facts div{padding:16px 14px 0 0}
+.facts b{display:block;font:900 clamp(30px,3vw,44px)/1 var(--d);text-transform:uppercase;white-space:nowrap}
+.facts span{font-size:14px;opacity:.85;line-height:1.35;display:block;margin-top:6px}
+.mos{grid-area:mos;position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;min-height:clamp(380px,46vw,640px)}
+.ft{position:relative;overflow:hidden;border-radius:8px;background:#0b2fd6;margin:0}
+.ft img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ft.a{grid-row:1/3}
+.ft.a img{animation:kb 22s ease-in-out infinite alternate;transform-origin:60% 40%}
+@keyframes kb{to{transform:scale(1.12)}}
+.ft figcaption{position:absolute;left:12px;bottom:12px;right:12px;display:flex;flex-wrap:wrap;gap:6px}
+.ft figcaption span{background:#fff;color:var(--tinta);font-weight:700;font-size:14px;padding:6px 10px;border-radius:4px;line-height:1.2}
+.ft figcaption span+span{background:var(--sol)}
+.sello{position:absolute;width:clamp(104px,11vw,150px);left:calc(52% - clamp(52px,5.5vw,75px));top:calc(50% - clamp(52px,5.5vw,75px));z-index:2;filter:drop-shadow(0 8px 18px rgba(4,10,50,.35))}
+.sello .giro{transform-origin:100px 100px;animation:gira 20s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(min-width:980px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"txt mos" "acc mos";column-gap:clamp(28px,4vw,64px);align-items:end;min-height:min(calc(100svh - 68px - 70px),800px)}.txt{align-self:end}.mos{align-self:stretch}}
+.cinta{background:var(--sol);color:var(--tinta);overflow:hidden;white-space:nowrap;border-block:2px solid var(--tinta)}
+.cinta .rio{display:inline-flex;align-items:center;gap:28px;padding:14px 0;animation:rio 38s linear infinite;font:900 clamp(30px,3.4vw,46px)/1 var(--d);text-transform:uppercase}
+.cinta svg{width:26px;height:26px;flex:none}
+@keyframes rio{to{transform:translateX(-50%)}}
+/* catálogo */
+.cat{background:var(--papel)}
+.head{display:grid;gap:18px}
+@media(min-width:900px){.head{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end}}
+.tools{display:grid;gap:14px;margin-top:34px;border-bottom:2px solid var(--tinta)}
+.cats{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+.cats button{flex:none;min-height:48px;padding:0 14px;border:0;border-bottom:4px solid transparent;background:transparent;font-weight:700;font-size:16px;cursor:pointer;color:var(--gris)}
+.cats button[aria-pressed=true]{border-bottom-color:var(--azul);color:var(--tinta)}
+.cats button:hover{color:var(--tinta)}
+.buscar{position:relative;max-width:420px;width:100%}
+.buscar input{width:100%;min-height:50px;border-radius:6px;border:2px solid var(--linea);background:#fff;padding:0 16px 0 46px;font-size:16px}
+.buscar input:focus{border-color:var(--azul);outline:0}
+.buscar svg{position:absolute;left:16px;top:50%;width:20px;height:20px;transform:translateY(-50%);opacity:.55}
+.head .buscar{justify-self:end}
+.cuenta{font-size:14px;color:var(--gris);margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,262px),1fr));gap:18px;margin-top:14px}
+.card{background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--linea);transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 18px 40px rgba(7,18,61,.14);transform:translateY(-3px)}
+.ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--c)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.06)}
+.tag{position:absolute;left:10px;top:10px;background:var(--tinta);color:#fff;font-size:13px;font-weight:600;padding:5px 9px;border-radius:4px}
+.gota{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--c);border:3px solid #fff}
+.cb{padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cb h3{font:700 25px/1 var(--d);text-transform:uppercase;letter-spacing:.005em}
+.cb p{font-size:15px;color:var(--gris);line-height:1.45;flex:1}
+.pres{display:flex;flex-wrap:wrap;gap:6px}
+.pres button{min-height:40px;padding:0 12px;border-radius:4px;border:2px solid var(--linea);background:#fff;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.pres button[aria-pressed=true]{border-color:var(--tinta);background:var(--tinta);color:#fff}
+.buy{display:flex;gap:8px;align-items:center}
+.step{display:flex;align-items:center;border:2px solid var(--linea);border-radius:6px;background:#fff;flex:none}
+.step button{width:40px;height:44px;border:0;background:none;font-size:20px;cursor:pointer}
+.step output{min-width:28px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.buy .btn{flex:1;min-height:48px;padding:0 14px}
+.vacio{grid-column:1/-1;padding:44px 20px;text-align:center;background:#fff;border-radius:8px;color:var(--gris)}
+/* negocios */
+.neg{position:relative;color:#fff;background:var(--tinta);overflow:hidden;isolation:isolate}
+.negbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease;z-index:-2}
+.negbg img.on{opacity:1}
+.neg::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,18,61,.95) 0%,rgba(7,18,61,.85) 45%,rgba(7,18,61,.45) 100%)}
+.neg .lead{color:rgba(255,255,255,.82)}
+.tabs{display:flex;gap:4px;overflow-x:auto;margin-top:30px;border-bottom:2px solid rgba(255,255,255,.25)}
+.tabs button{flex:none;min-height:50px;padding:0 16px;border:0;border-bottom:4px solid transparent;background:transparent;color:rgba(255,255,255,.72);font-weight:700;cursor:pointer;font-size:16px}
+.tabs button[aria-selected=true]{color:#fff;border-bottom-color:var(--sol)}
+.panel{display:grid;gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+.pinfo{display:flex;flex-direction:column;gap:18px}
+.pinfo h3{font-size:clamp(40px,4.6vw,72px)}
+.pinfo p{color:rgba(255,255,255,.88);max-width:52ch}
+.minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mini{background:#fff;color:var(--tinta);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.mini img{aspect-ratio:16/9;object-fit:cover;width:100%;height:auto}
+.mini div{padding:10px 12px 12px}
+.mini b{display:block;font:700 20px/1.02 var(--d);text-transform:uppercase}
+.mini span{font-size:13px;color:var(--gris)}
+@media(min-width:900px){.panel{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+/* calculadora */
+.calc{display:grid;gap:18px;margin-top:36px}
+.ins{display:grid;gap:20px;background:var(--papel);border-radius:8px;padding:clamp(20px,3vw,34px)}
+.campo label{display:block;font-weight:700;font-size:16px}
+.fila{display:flex;align-items:center;gap:12px;margin-top:6px}
+.fila input[type=range]{flex:1;accent-color:var(--azul);height:30px}
+.fila input[type=number]{width:100px;min-height:46px;border-radius:6px;border:2px solid var(--linea);background:#fff;padding:0 10px;font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
+.pre{display:flex;flex-wrap:wrap;gap:8px}
+.pre button{min-height:42px;padding:0 14px;border-radius:4px;border:2px solid var(--tinta);background:transparent;font-weight:700;font-size:14px;cursor:pointer}
+.pre button:hover{background:var(--tinta);color:#fff}
+.res{background:var(--azul);color:#fff;border-radius:8px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:20px;justify-content:space-between}
+.res small{font-size:16px;opacity:.9;font-weight:600}
+.big{font:900 clamp(80px,10vw,150px)/.85 var(--d);white-space:nowrap;margin-top:6px}
+.res p{font-size:16px;opacity:.95}
+.barra{display:flex;height:66px;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.14)}
+.barra div{transition:width .4s ease;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;overflow:hidden;white-space:nowrap;color:var(--tinta)}
+.b1{background:#a9c0ff}.b2{background:#fff}.b3{background:var(--sol)}
+.ley{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;margin-top:12px}
+.ley i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.nota{font-size:14px;color:var(--gris)}
+@media(min-width:900px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* presentaciones */
+.pres-b{background:var(--tinta);color:#fff}
+.pres-b .lead{color:rgba(255,255,255,.8)}
+.tres{display:grid;gap:18px;margin-top:36px}
+.tam{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;margin:0}
+.tam img{width:100%;height:100%;object-fit:cover}
+.tam::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(180deg,rgba(7,18,61,0),rgba(7,18,61,.92))}
+.tam figcaption{position:absolute;left:20px;right:20px;bottom:18px;z-index:1}
+.tam b{display:block;font:900 clamp(84px,9vw,132px)/.82 var(--d);color:var(--sol)}
+.tam strong{display:block;font:700 26px/1.1 var(--d);text-transform:uppercase;margin-top:8px}
+.tam span{display:block;font-size:15px;opacity:.88;margin-top:4px}
+.pasos{display:grid;gap:14px;margin-top:44px}
+.paso{display:flex;gap:16px;align-items:flex-start;border-top:2px solid rgba(255,255,255,.25);padding-top:18px}
+.paso svg{width:46px;height:46px;flex:none}
+.paso b{display:block;font:700 26px/1.05 var(--d);text-transform:uppercase;margin-bottom:6px}
+.paso p{font-size:15px;opacity:.82}
+@media(min-width:720px){.tres,.pasos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* sucursales */
+.suc{display:grid;gap:18px;margin-top:36px}
+.sc{border-radius:8px;overflow:hidden;border:1px solid var(--linea);background:#fff;display:flex;flex-direction:column}
+.sc figure{position:relative;margin:0;aspect-ratio:16/10;overflow:hidden}
+.sc figure img{width:100%;height:100%;object-fit:cover}
+.sc figure::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(180deg,rgba(7,18,61,0),rgba(7,18,61,.85))}
+.sc h3{position:absolute;left:18px;bottom:14px;z-index:1;color:#fff;font-size:clamp(34px,3vw,44px)}
+.sc .si{padding:18px 20px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
+.sc p{font-size:16px;color:var(--gris)}
+.sc .tel{white-space:nowrap}
+.sc .ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
+.sc .ac .btn{min-height:46px;padding:0 16px;font-size:15px}
+@media(min-width:760px){.suc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* cierre */
+.cta{position:relative;color:#fff;overflow:hidden;isolation:isolate;background:var(--azul)}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(18,68,255,.96) 30%,rgba(18,68,255,.55))}
+.cta .wrap{display:grid;gap:26px}
+.cta h2{font-size:clamp(56px,8vw,128px);max-width:12ch}
+.cta p{font-size:19px;max-width:48ch;opacity:.95}
+footer{background:var(--tinta);color:#fff}
+.pie{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+footer h4{font:700 22px/1 var(--d);text-transform:uppercase;margin:0 0 12px;color:var(--sol)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.cred{margin-top:40px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;opacity:.7;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+/* pedido */
+.flota{position:fixed;z-index:45;right:16px;bottom:16px;display:none;align-items:center;gap:14px;background:var(--tinta);color:#fff;border-radius:8px;padding:8px 8px 8px 18px;box-shadow:0 12px 34px rgba(5,12,40,.4)}
+.flota.on{display:flex}
+.flota b{font-weight:700;white-space:nowrap}
+.flota .btn{min-height:46px}
+.aviso{position:fixed;z-index:60;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;background:#fff;color:var(--tinta);padding:12px 18px;border-radius:6px;border-left:5px solid var(--sol);box-shadow:0 10px 30px rgba(5,12,40,.3);transition:.25s;font-weight:600;font-size:15px;max-width:calc(100vw - 32px);pointer-events:none}
+.aviso.on{opacity:1;transform:translate(-50%,0)}
+dialog{border:0;padding:0;border-radius:10px;width:min(580px,calc(100vw - 24px));max-height:calc(100svh - 24px);background:#fff;color:var(--tinta)}
+dialog::backdrop{background:rgba(5,12,40,.65)}
+.dh{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border-bottom:2px solid var(--tinta);position:sticky;top:0;background:#fff;z-index:1}
+.dh h2{font-size:44px}
+.x{width:46px;height:46px;border-radius:6px;border:2px solid var(--linea);background:#fff;font-size:24px;cursor:pointer}
+.db{padding:14px 20px;display:grid;gap:14px}
+.it{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--linea)}
+.it img{width:56px;height:56px;border-radius:6px;object-fit:cover;flex:none}
+.it .n{flex:1;font-size:15px;line-height:1.3;font-weight:600}
+.it .n small{display:block;color:var(--gris);font-size:13px;font-weight:500}
+.it .del{width:40px;height:40px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--gris)}
+.f label{display:block;font-weight:700;font-size:15px;margin-bottom:4px}
+.f input,.f select,.f textarea{width:100%;min-height:48px;border-radius:6px;border:2px solid var(--linea);background:#fff;padding:10px 12px;font-size:16px}
+.f textarea{min-height:76px;resize:vertical}
+.dos{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.df{display:flex;flex-wrap:wrap;gap:10px;padding:16px 20px 20px;border-top:1px solid var(--linea);position:sticky;bottom:0;background:#fff}
+.df .btn{flex:1 1 180px}
+.wa[aria-disabled=true]{opacity:.45;pointer-events:none}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 55%}@keyframes rv{from{opacity:.2;transform:translateY(56px)}}}
+@media(max-width:979px){.links{display:none}.pedbtn{margin-left:auto}}
+@media(max-width:600px){.it .step button{width:32px}.it img{width:44px;height:44px}.it{gap:8px}.logo small{display:none}.facts span{font-size:13px}.flota{left:12px;right:12px;bottom:12px;justify-content:space-between}.mos{gap:8px;min-height:420px}.ft figcaption span{font-size:13px}.head .buscar{justify-self:stretch;max-width:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ft.a img,.sello .giro,.cinta .rio,.rv{animation:none!important}.negbg img,.barra div,.card,.ph img{transition:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+ <div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Espuma, inicio">
+   <svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="6" fill="#1244ff"/><path d="M17 6S8 16.5 8 23a9 9 0 0 0 18 0C26 16.5 17 6 17 6Z" fill="#ffd43b"/><circle cx="29" cy="11" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="31" cy="19" r="1.8" fill="#fff"/><path d="M12.5 22.5a4.6 4.6 0 0 0 3.6 5.2" fill="none" stroke="#07123d" stroke-width="2.2" stroke-linecap="round"/></svg>
+   <span><b>Espuma</b><small>Materias primas para limpieza</small></span>
+  </a>
+  <nav class="links" aria-label="Secciones"><a href="#productos">Catálogo</a><a href="#negocios">Por giro</a><a href="#ganancia">Calcula tu ganancia</a><a href="#presentaciones">Presentaciones</a><a href="#sucursales">Sucursales</a></nav>
+  <button class="btn sol pedbtn" type="button" data-abrir>Mi pedido <span class="cnt" id="cnt">0</span></button>
+ </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+ <div class="wrap">
+  <div class="txt">
+   <h1 class="dsp">Materia prima para limpieza a precio de mayoreo</h1>
+   <p class="lead">Suavizantes, limpiadores, desengrasantes, jabones, cloro y materias primas por garrafa y por tambo para lavanderías, cocinas, autolavados y para quien fabrica o revende. Arma tu pedido y mándalo por WhatsApp a cualquiera de nuestras 3 sucursales.</p>
+  </div>
+  <div class="mos">
+   <figure class="ft a"><img src="img/h-vertido.webp" alt="Materia prima líquida vertida en un matraz" width="900" height="1180" fetchpriority="high"><figcaption><span>Bases, fragancias y colorantes</span><span>Para fabricar</span></figcaption></figure>
+   <figure class="ft b"><img src="img/h-garrafas.webp" alt="Garrafas de plástico de colores" width="900" height="640"><figcaption><span>Garrafas y tambos</span></figcaption></figure>
+   <figure class="ft"><img src="img/h-botellas.webp" alt="Botellas de detergente y suavizante" width="900" height="640"><figcaption><span>Suavizantes y detergentes</span></figcaption></figure>
+   <svg class="sello" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><circle cx="100" cy="100" r="99" fill="#ffd43b"/><circle cx="100" cy="100" r="58" fill="#07123d"/><g class="giro"><text font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="25" fill="#07123d" letter-spacing="2"><textPath href="#circ">MAYOREO · GARRAFA · TAMBO · 3 SUCURSALES ·</textPath></text></g><path d="M100 66s-20 22-20 36a20 20 0 0 0 40 0c0-14-20-36-20-36Z" fill="#ffd43b"/><path d="M90 102a10 10 0 0 0 8 11" fill="none" stroke="#07123d" stroke-width="4" stroke-linecap="round"/></svg>
+  </div>
+  <div class="acc">
+   <div class="ctas"><a class="btn sol" href="#productos">Ver catálogo y pedir</a><a class="btn lin" id="waHero" href="https://wa.me/?text=Hola%2C%20quiero%20cotizar%20productos%20de%20limpieza%20a%20mayoreo."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Cotizar por WhatsApp</a></div>
+   <div class="facts"><div><b>3</b><span>sucursales para surtirte cerca</span></div><div><b>4–200 L</b><span>del galón al tambo</span></div><div><b>1 mensaje</b><span>y mandas todo tu pedido</span></div></div>
+  </div>
+ </div>
+</section>
+<div class="cinta" aria-hidden="true"><div class="rio" id="rio"></div></div>
+
+<section class="band cat" id="productos">
+ <div class="wrap">
+  <div class="head rv"><div><h2 class="dsp">Catálogo de mayoreo</h2><p class="lead">Elige presentación y cantidad, agrégalo y mándanos la lista por WhatsApp. Te confirmamos precio y existencia en tu sucursal.</p><p class="muestra">Productos, sucursales y fotos de muestra para esta maqueta.</p></div>
+   <div class="buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Buscar suavizante, cloro, texapon…" aria-label="Buscar producto"></div></div>
+  <div class="tools"><div class="cats" id="cats" role="group" aria-label="Categorías"></div></div>
+  <p class="cuenta" id="cuenta"></p>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="band neg" id="negocios">
+ <div class="negbg" id="negbg"></div>
+ <div class="wrap">
+  <h2 class="dsp">Lo que usa tu negocio, en un solo pedido</h2>
+  <p class="lead">Elige tu giro y agrega de una vez los productos que más se usan en él.</p>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Tipo de negocio"></div>
+  <div class="panel" id="panel" role="tabpanel"></div>
+ </div>
+</section>
+
+<section class="band" id="ganancia">
+ <div class="wrap">
+  <div class="rv"><h2 class="dsp">¿Revendes? Calcula lo que te queda</h2><p class="lead">Compra a granel, envasa por litro y vende con tu marca. Mueve los números y mira tu ganancia por pedido.</p></div>
+  <div class="calc">
+   <div class="ins">
+    <div class="pre" role="group" aria-label="Cantidad rápida"><button type="button" data-l="20">Garrafa 20 L</button><button type="button" data-l="100">5 garrafas</button><button type="button" data-l="200">Tambo 200 L</button></div>
+    <div class="campo"><label for="nL">Litros que compras</label><div class="fila"><input type="range" id="rL" min="1" max="1000" step="1" value="20" aria-label="Litros que compras"><input type="number" id="nL" min="1" max="1000" step="1" value="20" inputmode="numeric"></div></div>
+    <div class="campo"><label for="nC">Costo por litro ($)</label><div class="fila"><input type="range" id="rC" min="1" max="200" step="1" value="22" aria-label="Costo por litro"><input type="number" id="nC" min="0" max="200" step="0.5" value="22" inputmode="decimal"></div></div>
+    <div class="campo"><label for="nE">Envase y etiqueta por litro ($)</label><div class="fila"><input type="range" id="rE" min="0" max="50" step="0.5" value="6" aria-label="Envase y etiqueta por litro"><input type="number" id="nE" min="0" max="50" step="0.5" value="6" inputmode="decimal"></div></div>
+    <div class="campo"><label for="nV">Precio de venta por litro ($)</label><div class="fila"><input type="range" id="rV" min="1" max="300" step="1" value="45" aria-label="Precio de venta por litro"><input type="number" id="nV" min="0" max="300" step="0.5" value="45" inputmode="decimal"></div></div>
+    <p class="nota">Números de ejemplo: pon tus costos y precios.</p>
+   </div>
+   <div class="res" aria-live="polite">
+    <div><small>Te quedan</small><div class="big" id="gan">$340</div><p id="frase" style="margin-top:14px"></p></div>
+    <div><div class="barra"><div class="b1" id="b1"></div><div class="b2" id="b2"></div><div class="b3" id="b3"></div></div><div class="ley"><span><i style="background:#a9c0ff"></i>Producto</span><span><i style="background:#fff"></i>Envase y etiqueta</span><span><i style="background:var(--sol)"></i>Tu ganancia</span></div></div>
+    <a class="btn sol" href="#productos" style="align-self:flex-start">Ver productos para envasar</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band pres-b" id="presentaciones">
+ <div class="wrap">
+  <div class="rv"><h2 class="dsp">Del galón al tambo</h2><p class="lead">Compra la cantidad que mueve tu negocio.</p></div>
+  <div class="tres">
+   <figure class="tam rv"><img src="img/pr-galon.webp" alt="Galón de plástico blanco" loading="lazy" width="700" height="875"><figcaption><b>4 L</b><strong>Galón</strong><span>Para probar un aroma o surtir un local chico.</span></figcaption></figure>
+   <figure class="tam rv"><img src="img/pr-garrafa.webp" alt="Garrafas de plástico" loading="lazy" width="700" height="875"><figcaption><b>20 L</b><strong>Garrafa</strong><span>Para surtir tu negocio o envasar por litro.</span></figcaption></figure>
+   <figure class="tam rv"><img src="img/pr-tambo.webp" alt="Tambos industriales" loading="lazy" width="700" height="875"><figcaption><b>200 L</b><strong>Tambo</strong><span>Para producción, reventa y consumo alto.</span></figcaption></figure>
+  </div>
+  <div class="pasos">
+   <div class="paso"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="5" width="32" height="38" rx="4" fill="#ffd43b"/><path d="M15 16h18M15 24h18M15 32h11" stroke="#07123d" stroke-width="3" stroke-linecap="round"/></svg><div><b>Arma tu lista</b><p>Agrega productos del catálogo con su presentación y cantidad.</p></div></div>
+   <div class="paso"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5a19 19 0 0 0-16.3 28.8L5 43l9.5-2.6A19 19 0 1 0 24 5Z" fill="#ffd43b"/><path d="M16 22h16M16 29h10" stroke="#07123d" stroke-width="3" stroke-linecap="round"/></svg><div><b>Mándala por WhatsApp</b><p>Elige tu sucursal y envía la lista con un toque.</p></div></div>
+   <div class="paso"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#ffd43b"/><path d="m15 24 6 6 12-13" stroke="#07123d" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Recoge o recibe</b><p>Te confirmamos precio, existencia y cómo te lo entregamos.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="sucursales">
+ <div class="wrap">
+  <div class="rv"><h2 class="dsp">Tres sucursales para surtirte</h2><p class="lead">Pide a la que te quede más cerca. Cada una recibe pedidos por WhatsApp.</p></div>
+  <div class="suc" id="suc"></div>
+ </div>
+</section>
+
+<section class="band cta">
+ <img src="img/cta.webp" alt="" loading="lazy" width="1600" height="900">
+ <div class="wrap">
+  <h2 class="dsp">¿Listo para surtir tu negocio?</h2>
+  <p>Manda tu lista y te respondemos con precio y existencia.</p>
+  <div class="ctas"><a class="btn sol" href="#productos">Armar mi pedido</a><button class="btn lin" type="button" data-abrir>Ver mi pedido</button></div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div class="pie">
+   <div><a class="logo" href="#inicio"><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="6" fill="#1244ff"/><path d="M17 6S8 16.5 8 23a9 9 0 0 0 18 0C26 16.5 17 6 17 6Z" fill="#ffd43b"/><circle cx="29" cy="11" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="31" cy="19" r="1.8" fill="#fff"/></svg><span><b>Espuma</b><small>Materias primas para limpieza</small></span></a><p style="margin-top:14px;font-size:15px;opacity:.8;max-width:34ch">Materias primas y productos de limpieza a mayoreo para negocios, distribuidores y emprendedores.</p></div>
+   <div><h4>Catálogo</h4><ul id="fcats"></ul></div>
+   <div><h4>Sucursales</h4><ul id="fsuc"></ul></div>
+   <div><h4>Pedidos</h4><ul><li><a href="#productos">Armar mi pedido</a></li><li><a href="#negocios">Productos por giro</a></li><li><a href="#ganancia">Calculadora de ganancia</a></li><li><a href="https://wa.me/?text=Hola%2C%20quiero%20cotizar%20productos%20de%20limpieza%20a%20mayoreo.">WhatsApp</a></li></ul></div>
+  </div>
+  <div class="cred"><span>© 2026 Espuma · Materias primas para limpieza</span><span>Fotografías de Unsplash, uso libre</span><span>Sitio por BG Impulso Digital</span></div>
+ </div>
+</footer>
+
+<div class="flota" id="flota"><b id="fTxt">Mi pedido</b><button class="btn sol" type="button" data-abrir>Ver y enviar</button></div>
+<div class="aviso" id="aviso" role="status"></div>
+
+<dialog id="ped" aria-labelledby="pedT">
+ <div class="dh"><h2 class="dsp" id="pedT">Mi pedido</h2><button class="x" type="button" id="cerrar" aria-label="Cerrar">×</button></div>
+ <div class="db">
+  <div id="items"></div>
+  <div class="f"><label for="fSuc">Sucursal</label><select id="fSuc"></select></div>
+  <div class="dos"><div class="f"><label for="fNom">Tu nombre</label><input id="fNom" autocomplete="name"></div><div class="f"><label for="fNeg">Negocio</label><input id="fNeg" placeholder="Lavandería, restaurante…"></div></div>
+  <div class="f"><label for="fNot">Notas</label><textarea id="fNot" placeholder="Aromas, horario para recoger, facturación…"></textarea></div>
+  <p class="nota">Sin precios en línea: la sucursal te responde con precio y existencia.</p>
+ </div>
+ <div class="df"><button class="btn lt" type="button" id="copiar">Copiar pedido</button><a class="btn azul wa" id="enviar" href="#">Enviar por WhatsApp</a></div>
+</dialog>
+
+<script>
+{
+const WA='';
+const DEF=['4 L','20 L','200 L'];
+const P=[
+ {id:'suav-lav',n:'Suavizante de telas aroma lavanda',cat:'Suavizantes',c:'#a98bff',u:'Ropa suave y perfumada para lavanderías, hoteles y reventa.'},
+ {id:'suav-beb',n:'Suavizante aroma bebé',cat:'Suavizantes',c:'#8fcbff',u:'Aroma suave para ropa de bebé, sábanas y toallas.'},
+ {id:'suav-pri',n:'Suavizante concentrado aroma primavera',cat:'Suavizantes',c:'#ff8fc8',u:'Concentrado para diluir y rendir más por litro.'},
+ {id:'multi-mar',n:'Limpiador multiusos aroma mar fresco',cat:'Limpiadores',c:'#27c4f5',u:'Pisos, baños y superficies con una sola garrafa.'},
+ {id:'multi-lav',n:'Limpiador multiusos aroma lavanda',cat:'Limpiadores',c:'#9b7bff',u:'El aroma que más se reconoce en casas y oficinas.'},
+ {id:'pino',n:'Limpiador de pisos aroma pino',cat:'Limpiadores',c:'#d98b1f',u:'Aroma clásico para pisos de casa, oficina y comercio.'},
+ {id:'deg-coc',n:'Desengrasante para cocina',cat:'Desengrasantes',c:'#ff7a2f',u:'Campanas, planchas, freidoras y pisos de cocina.'},
+ {id:'deg-ind',n:'Desengrasante industrial para motor',cat:'Desengrasantes',c:'#f4a51c',u:'Motores, maquinaria y pisos de taller.'},
+ {id:'trastes',n:'Lavatrastes líquido aroma limón',cat:'Jabones',c:'#b7e21b',u:'Para cocinas de casa, fondas y restaurantes.'},
+ {id:'deterg',n:'Detergente líquido para ropa',cat:'Jabones',c:'#2f7bff',u:'Para lavadora y lavado a mano.'},
+ {id:'manos',n:'Jabón líquido para manos',cat:'Jabones',c:'#7ad06b',u:'Para dispensadores de baños, cocinas y oficinas.'},
+ {id:'cloro',n:'Cloro (hipoclorito de sodio)',cat:'Cloros',c:'#f2ec6b',u:'Desinfección y blanqueo de ropa, pisos y baños.'},
+ {id:'shampoo',n:'Shampoo para autos',cat:'Autolavado',c:'#ff4f6d',u:'Espuma abundante para lavado a mano o a presión.'},
+ {id:'llantas',n:'Abrillantador de llantas',cat:'Autolavado',c:'#4a4f63',u:'Acabado negro brillante para llantas y plásticos.'},
+ {id:'aroma',n:'Aromatizante ambiental',cat:'Aromas',c:'#ffb0d0',u:'Para baños, recepciones, salas de espera y autos.'},
+ {id:'base-suav',n:'Base concentrada para suavizante',cat:'Materias primas',c:'#e3e8f3',u:'Prepara tu propio suavizante: agrega agua, aroma y color.',pr:['20 kg','200 kg']},
+ {id:'texapon',n:'Lauril éter sulfato de sodio (texapon)',cat:'Materias primas',c:'#f3e3b0',u:'Espumante base para shampoo, lavatrastes y jabones.',pr:['20 kg','200 kg']},
+ {id:'sulfo',n:'Ácido sulfónico',cat:'Materias primas',c:'#7a4320',u:'Base para detergentes y lavatrastes.',pr:['20 kg','200 kg']},
+ {id:'fragancias',n:'Fragancias concentradas',cat:'Materias primas',c:'#ffc24b',u:'Lavanda, bebé, primavera, limón, pino y más.',pr:['1 L','4 L','20 L']},
+ {id:'colorantes',n:'Colorantes para productos de limpieza',cat:'Materias primas',c:'#e8318a',u:'Color para suavizante, multiusos o jabón.',pr:['250 g','1 kg']}
+];
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+const CATS=['Todos',...new Set(P.map(p=>p.cat))];
+const SEG=[
+ {k:'lav',n:'Lavanderías',t:'Que nunca te quedes a media carga',d:'Suavizante, detergente y cloro por garrafa o por tambo, con los aromas que piden tus clientes.',ids:['suav-lav','suav-beb','deterg','cloro']},
+ {k:'coc',n:'Restaurantes y cocinas',t:'Cocina limpia al cerrar cada día',d:'Desengrasante para campanas y planchas, lavatrastes, multiusos y cloro para el turno completo.',ids:['deg-coc','trastes','multi-mar','cloro']},
+ {k:'auto',n:'Autolavados',t:'Todo lo que lleva cada servicio',d:'Shampoo, desengrasante para motor, abrillantador de llantas y aromatizante para entregar el auto oliendo a limpio.',ids:['shampoo','deg-ind','llantas','aroma']},
+ {k:'hotel',n:'Hoteles, oficinas y escuelas',t:'Mantenimiento diario sin quedarte sin producto',d:'Multiusos, limpiador de pisos, jabón para manos y aromatizante para pasillos, baños y recepciones.',ids:['multi-lav','pino','manos','aroma']},
+ {k:'fab',n:'Fabricas o revendes',t:'Haz tus productos y véndelos con tu marca',d:'Bases, texapon, fragancias y colorantes para preparar suavizantes, multiusos y jabones, o garrafas listas para envasar.',ids:['base-suav','texapon','fragancias','colorantes']}
+];
+const SU=[
+ {id:'centro',n:'Centro',dir:'Av. Principal 214, Col. Centro',h:'Lunes a sábado, 8:00 a 18:00',tel:'55 5555 0101',wa:''},
+ {id:'norte',n:'Norte',dir:'Calzada Industrial 1180, Col. Industrial',h:'Lunes a sábado, 8:00 a 18:00',tel:'55 5555 0102',wa:''},
+ {id:'oriente',n:'Oriente',dir:'Av. del Trabajo 3050, Col. Moderna',h:'Lunes a viernes, 9:00 a 18:00',tel:'55 5555 0103',wa:''}
+];
+const $=s=>document.querySelector(s);
+const img=id=>`img/${id}.webp`;
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const defPres=p=>{const pr=p.pr||DEF;return pr.includes('20 L')?'20 L':pr[0]};
+const K='espuma-pedido';
+let st={order:[],suc:'centro',nom:'',neg:'',not:''};
+try{const s=JSON.parse(localStorage.getItem(K));if(s&&Array.isArray(s.order))st=Object.assign(st,s);st.order=st.order.filter(o=>byId[o.id]&&o.qty>0);if(!SU.some(x=>x.id===st.suc))st.suc='centro'}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+let tAv;
+const aviso=t=>{const a=$('#aviso');a.textContent=t;a.classList.add('on');clearTimeout(tAv);tAv=setTimeout(()=>a.classList.remove('on'),2200)};
+const add=(id,pres,qty,silent)=>{const f=st.order.find(o=>o.id===id&&o.pres===pres);if(f)f.qty+=qty;else st.order.push({id,pres,qty});save();upd();if(!silent)aviso(`Agregado: ${qty} × ${byId[id].n} (${pres})`)};
+
+/* cinta */
+const gota='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2S4 11 4 16a8 8 0 0 0 16 0c0-5-8-14-8-14Z" fill="#1244ff"/></svg>';
+const palabras=['Suavizantes','Limpiadores','Desengrasantes','Jabones','Cloro','Aromatizantes','Materias primas','Por garrafa','Por tambo'];
+const tira=palabras.map(w=>`<span>${w}</span>${gota}`).join('');
+$('#rio').innerHTML=tira+tira;
+
+/* catálogo */
+let cat='Todos',q='';
+$('#cats').innerHTML=CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c==='Todos'}">${c}</button>`).join('');
+const card=p=>{const pr=p.pr||DEF,d=defPres(p);return `<article class="card" style="--c:${p.c}" data-id="${p.id}"><div class="ph"><img src="${img(p.id)}" alt="${p.n}" loading="lazy" width="640" height="480"><span class="tag">${p.cat}</span><span class="gota" title="Color del producto"></span></div><div class="cb"><h3>${p.n}</h3><p>${p.u}</p><div class="pres" role="group" aria-label="Presentación">${pr.map(x=>`<button type="button" data-p="${x}" aria-pressed="${x===d}">${x}</button>`).join('')}</div><div class="buy"><div class="step"><button type="button" data-q="-1" aria-label="Menos">−</button><output>1</output><button type="button" data-q="1" aria-label="Más">+</button></div><button type="button" class="btn azul add">Agregar al pedido</button></div></div></article>`};
+const render=()=>{const nq=norm(q.trim());const L=P.filter(p=>(cat==='Todos'||p.cat===cat)&&(!nq||norm(p.n+' '+p.cat+' '+p.u).includes(nq)));$('#grid').innerHTML=L.length?L.map(card).join(''):`<div class="vacio">No encontramos ese producto en la lista. <a href="https://wa.me/?text=${encodeURIComponent('Hola, ¿manejan '+q.trim()+'?')}">Pregúntanos por WhatsApp</a> y te decimos si lo manejamos.</div>`;$('#cuenta').textContent=L.length===1?'1 producto':`${L.length} productos`};
+render();
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;document.querySelectorAll('#cats button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('#q').addEventListener('input',e=>{q=e.target.value;render()});
+$('#grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;const o=c.querySelector('output');
+ const bp=e.target.closest('[data-p]');if(bp){c.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===bp));return}
+ const bq=e.target.closest('[data-q]');if(bq){o.textContent=Math.max(1,Math.min(999,+o.textContent+ +bq.dataset.q));return}
+ if(e.target.closest('.add')){const pr=c.querySelector('[data-p][aria-pressed=true]').dataset.p;add(c.dataset.id,pr,+o.textContent);o.textContent=1}});
+
+/* negocios */
+let si=0;
+$('#negbg').innerHTML=SEG.map((s,i)=>`<img src="img/s-${s.k}.webp" alt="" width="1600" height="1000" ${i?'loading="lazy"':''} class="${i?'':'on'}">`).join('');
+$('#tabs').innerHTML=SEG.map((s,i)=>`<button type="button" role="tab" id="tab${i}" aria-selected="${i===0}" data-i="${i}">${s.n}</button>`).join('');
+const setSeg=i=>{si=i;const s=SEG[i];document.querySelectorAll('#tabs button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});document.querySelectorAll('#negbg img').forEach((m,j)=>m.classList.toggle('on',j===i));$('#panel').setAttribute('aria-labelledby','tab'+i);
+ $('#panel').innerHTML=`<div class="pinfo"><h3 class="dsp">${s.t}</h3><p>${s.d}</p><button class="btn sol" type="button" id="segAdd" style="align-self:flex-start">Agregar los ${s.ids.length} al pedido</button></div><div class="minis">${s.ids.map(id=>`<div class="mini"><img src="${img(id)}" alt="${byId[id].n}" loading="lazy" width="640" height="480"><div><b>${byId[id].n}</b><span>${defPres(byId[id])}</span></div></div>`).join('')}</div>`};
+setSeg(0);
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setSeg(+b.dataset.i)});
+$('#tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const n=(si+(e.key==='ArrowRight'?1:SEG.length-1))%SEG.length;setSeg(n);$('#tab'+n).focus()});
+$('#panel').addEventListener('click',e=>{if(!e.target.closest('#segAdd'))return;SEG[si].ids.forEach(id=>add(id,defPres(byId[id]),1,true));aviso(`Agregados ${SEG[si].ids.length} productos para ${SEG[si].n.toLowerCase()}`)});
+
+/* calculadora */
+const fmt=n=>(n<0?'−$':'$')+Math.abs(Math.round(n)).toLocaleString('es-MX');
+const val=id=>Math.max(0,parseFloat($('#'+id).value)||0);
+const calc=()=>{const L=Math.max(1,val('nL')),c=val('nC'),en=val('nE'),v=val('nV');const ing=L*v,cos=L*(c+en),g=ing-cos;$('#gan').textContent=fmt(g);
+ $('#frase').textContent=g>=0?`Vendes ${L.toLocaleString('es-MX')} litros a ${fmt(v)}: entran ${fmt(ing)}, pagas ${fmt(cos)} de producto y envase, y te quedan ${fmt(g)}${ing>0?` (${Math.round(g/ing*100)} % de cada venta)`:''}.`:`Con estos números pierdes ${fmt(-g)}. Revisa tu precio de venta por litro.`;
+ const tot=Math.max(ing,cos)||1;[[L*c,'#b1'],[L*en,'#b2'],[g,'#b3']].forEach(([x,id])=>{const el=$(id),p=Math.max(0,x)/tot*100;el.style.width=p+'%';el.textContent=p>14?fmt(x):''})};
+[['rL','nL'],['rC','nC'],['rE','nE'],['rV','nV']].forEach(([r,n])=>{$('#'+r).addEventListener('input',()=>{$('#'+n).value=$('#'+r).value;calc()});$('#'+n).addEventListener('input',()=>{$('#'+r).value=$('#'+n).value;calc()})});
+document.querySelectorAll('[data-l]').forEach(b=>b.addEventListener('click',()=>{$('#nL').value=$('#rL').value=b.dataset.l;calc()}));
+calc();
+
+/* sucursales */
+$('#suc').innerHTML=SU.map(s=>`<article class="sc rv"><figure><img src="img/su-${s.id}.webp" alt="Sucursal ${s.n}" loading="lazy" width="800" height="600"><h3 class="dsp">Sucursal ${s.n}</h3></figure><div class="si"><p>${s.dir}</p><p>${s.h}</p><p>Tel. <span class="tel">${s.tel}</span></p><div class="ac"><button class="btn azul" type="button" data-suc="${s.id}">Pedir a esta sucursal</button><a class="btn lt" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.dir)}">Cómo llegar</a></div></div></article>`).join('');
+$('#fsuc').innerHTML=SU.map(s=>`<li><a href="#sucursales">Sucursal ${s.n}</a></li>`).join('');
+$('#fcats').innerHTML=CATS.slice(1).map(c=>`<li><a href="#productos" data-fc="${c}">${c}</a></li>`).join('');
+$('#fcats').addEventListener('click',e=>{const a=e.target.closest('[data-fc]');if(a){const b=document.querySelector(`#cats [data-c="${a.dataset.fc}"]`);if(b)b.click()}});
+$('#fSuc').innerHTML=SU.map(s=>`<option value="${s.id}">Sucursal ${s.n} · ${s.dir}</option>`).join('');
+
+/* pedido */
+const dlg=$('#ped');
+const abrir=()=>{renderItems();if(dlg.showModal){if(!dlg.open)dlg.showModal()}else dlg.setAttribute('open','')};
+document.addEventListener('click',e=>{if(e.target.closest('[data-abrir]'))abrir();const s=e.target.closest('[data-suc]');if(s){st.suc=s.dataset.suc;save();abrir()}});
+$('#cerrar').addEventListener('click',()=>dlg.close?dlg.close():dlg.removeAttribute('open'));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const msg=()=>{const s=SU.find(x=>x.id===st.suc);let t='Hola, quiero hacer un pedido de mayoreo:\n';st.order.forEach(o=>{t+=`• ${o.qty} × ${byId[o.id].n} (${o.pres})\n`});t+=`\nPedido para: ${s?'Sucursal '+s.n:'la sucursal más cercana'}`;if(st.nom.trim())t+=`\nNombre: ${st.nom.trim()}`;if(st.neg.trim())t+=`\nNegocio: ${st.neg.trim()}`;if(st.not.trim())t+=`\nNotas: ${st.not.trim()}`;return t+'\n\n¿Me confirman precio y existencia?'};
+const link=()=>{const s=SU.find(x=>x.id===st.suc);const num=((s&&s.wa)||WA).replace(/\D/g,'');const a=$('#enviar');a.href=`https://wa.me/${num}?text=${encodeURIComponent(msg())}`;a.setAttribute('aria-disabled',st.order.length?'false':'true')};
+const renderItems=()=>{$('#items').innerHTML=st.order.length?st.order.map((o,i)=>`<div class="it"><img src="${img(o.id)}" alt="" width="56" height="56"><div class="n">${byId[o.id].n}<small>${o.pres}</small></div><div class="step"><button type="button" data-iq="-1" data-k="${i}" aria-label="Menos">−</button><output>${o.qty}</output><button type="button" data-iq="1" data-k="${i}" aria-label="Más">+</button></div><button class="del" type="button" data-del="${i}" aria-label="Quitar ${byId[o.id].n}">×</button></div>`).join(''):`<p class="nota" style="padding:8px 0">Tu pedido está vacío. Agrega productos del catálogo o elige tu giro en «Por giro».</p>`;
+ $('#fSuc').value=st.suc;$('#fNom').value=st.nom;$('#fNeg').value=st.neg;$('#fNot').value=st.not;link()};
+$('#items').addEventListener('click',e=>{const q=e.target.closest('[data-iq]'),d=e.target.closest('[data-del]');if(q){const o=st.order[+q.dataset.k];o.qty=Math.max(1,Math.min(999,o.qty+ +q.dataset.iq))}else if(d){st.order.splice(+d.dataset.del,1)}else return;save();upd();renderItems()});
+[['fSuc','suc'],['fNom','nom'],['fNeg','neg'],['fNot','not']].forEach(([id,k])=>$('#'+id).addEventListener('input',e=>{st[k]=e.target.value;save();link()}));
+$('#enviar').addEventListener('click',e=>{if(!st.order.length)e.preventDefault()});
+$('#copiar').addEventListener('click',()=>{if(!st.order.length){aviso('Agrega productos primero');return}try{navigator.clipboard.writeText(msg()).then(()=>aviso('Pedido copiado'),()=>aviso('No se pudo copiar'))}catch(err){aviso('No se pudo copiar')}});
+const upd=()=>{const n=st.order.length,u=st.order.reduce((a,o)=>a+o.qty,0);$('#cnt').textContent=n;$('#flota').classList.toggle('on',n>0);$('#fTxt').textContent=n===1?`1 producto · ${u} pza${u>1?'s':''}`:`${n} productos · ${u} pzas`;$('#waHero').href=n?`https://wa.me/${WA.replace(/\D/g,'')}?text=${encodeURIComponent(msg())}`:'https://wa.me/?text=Hola%2C%20quiero%20cotizar%20productos%20de%20limpieza%20a%20mayoreo.'};
+upd();
+}
+</script>
+</body>
+</html>
