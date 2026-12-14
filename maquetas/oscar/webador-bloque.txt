@@ -1,0 +1,798 @@
+<!-- ÓSCAR HERRERA · RENTA Y VENTA DE MAQUINARIA (sitio de muestra, BG Impulso Digital). Bloque único para un elemento «Código HTML» de Webador. Fuente: BG IMPULSO DIGITAL/oscar-herrera-maquinaria. Archivos en https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/ -->
+<link rel="preload" href="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/letras/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/letras/kalam-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+html:has(#oh-app){scroll-padding-top:66px}
+body:has(#oh-app){margin:0!important;padding:0!important;background:#211f1a!important;overflow-x:clip!important}
+body:has(#oh-app) header:not(#oh-app header),body:has(#oh-app) .jw-header,body:has(#oh-app) .jw-header-container,body:has(#oh-app) .jw-mobile-header,body:has(#oh-app) .jw-top-bar,body:has(#oh-app) .jw-menu,body:has(#oh-app) .jw-menu-copy,body:has(#oh-app) .jw-mobile-menu,body:has(#oh-app) .gvx-header,body:has(#oh-app) .gvx-mobile-overlay,body:has(#oh-app) .gvx-scrim,body:has(#oh-app) .gvx-mega,body:has(#oh-app) [class*="gvx4-"],body:has(#oh-app) .gvf2-footer,body:has(#oh-app) .gvf2-dock,body:has(#oh-app) .gvf2-scroll-top,body:has(#oh-app) [class*="gvf3-"],body:has(#oh-app) .vmk-apple-top-btn,body:has(#oh-app) .jw-bottom-bar__container,body:has(#oh-app) .jw-bottom-bar__spacer,body:has(#oh-app) .scroll-top.diamond,body:has(#oh-app) .jw-scroll-top,body:has(#oh-app) .jw-breadcrumbs,body:has(#oh-app) .jw-breadcrumb,body:has(#oh-app) .jw-element-breadcrumb,body:has(#oh-app) .block-footer,body:has(#oh-app) footer:not(#oh-app footer),body:has(#oh-app) #crisp-chatbox,body:has(#oh-app) .crisp-client,body:has(#oh-app) .cc-13wro{display:none!important;width:0!important;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;visibility:hidden!important}
+body:has(#oh-app) .jw-strip-root>.jw-strip:not(:has(#oh-app)){display:none!important}
+body:has(#oh-app) .jw-strip:has(#oh-app),body:has(#oh-app) .jw-strip:has(#oh-app)>.jw-strip__content-container,body:has(#oh-app) .jw-strip:has(#oh-app) .jw-strip__content,body:has(#oh-app) .jw-strip:has(#oh-app) .jw-html-wrapper,body:has(#oh-app) .jw-strip:has(#oh-app) .jw-element{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;overflow:visible!important;transform:none!important}
+body:has(#oh-app) main:not(#oh-app main),body:has(#oh-app) .jw-body,body:has(#oh-app) .main-content,body:has(#oh-app) .jw-content,body:has(#oh-app) .jw-section{margin:0!important;padding:0!important;max-width:none!important;overflow:visible!important;transform:none!important}
+#oh-app :is(h1,h2,h3,h4)::after,#oh-app :is(h1,h2,h3,h4)::before{content:none!important;display:none!important}
+#oh-app :is(h1,h2,h3,h4,p,a,span,b,small,strong,label,button,input,select,textarea,dt,dd,summary){letter-spacing:inherit;text-shadow:none}
+#oh-app div{max-width:none}
+#oh-app :is(input,select,textarea){box-shadow:none;height:auto}
+@font-face{font-family:'OH Archivo';src:url('https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/letras/archivo-latin.woff2') format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:'OH Kalam';src:url('https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/letras/kalam-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'OH Kalam';src:url('https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/letras/kalam-700.woff2') format('woff2');font-weight:700;font-display:swap}
+#oh-app{
+--canario:#f4d23c;--hoja:#f7f4ea;--ficha:#fffdf6;--rosa:#f5c6cf;--carbon:#1f3a9e;--carbon-claro:rgba(31,58,158,.1);
+--tinta:#141414;--tinta-2:#3a362d;--rojo:#d2261e;--rojo-hondo:#a51b14;--guia:#5a564b;--regla:rgba(20,20,20,.78);
+--renglon:rgba(56,98,186,.26);--carton:#211f1a;
+--imp:'OH Archivo','Archivo','Arial Narrow',Arial,sans-serif;--pluma:'OH Kalam','Kalam','Segoe Print','Comic Sans MS',cursive;
+--sale:cubic-bezier(.16,1,.3,1);--lomo:58px;
+position:relative;isolation:isolate;display:block;font-family:var(--imp);font-size:17px;line-height:1.5;font-weight:420;font-stretch:100%;
+color:var(--tinta);background:var(--hoja);-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;
+-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;caret-color:var(--carbon);
+--papel:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .08 0 0 0 0 .04 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+--tinta-sello:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 0 0 0 2.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)'/%3E%3C/svg%3E");
+}
+#oh-app *,#oh-app *::before,#oh-app *::after{box-sizing:border-box}
+#oh-app ::selection{background:var(--carbon);color:#fff}
+#oh-app :is(h1,h2,h3,h4,p,ul,ol,figure,dl,dd,dt,blockquote){margin:0;padding:0}
+#oh-app :is(h1,h2,h3,h4){color:inherit;font-family:var(--imp);text-wrap:balance}
+#oh-app :is(ul,ol){list-style:none}
+#oh-app img{display:block;max-width:100%;height:auto;border:0}
+#oh-app a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1.5px}
+#oh-app :is(button,input,select,textarea){font:inherit;color:inherit;letter-spacing:inherit;margin:0}
+#oh-app button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+#oh-app :focus-visible{outline:3px solid var(--carbon);outline-offset:3px}
+#oh-app .oh-oculto{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+#oh-app [id]{scroll-margin-top:calc(var(--lomo) + 8px)}
+#oh-app .oh-etq{display:block;font-family:var(--imp);font-size:12.5px;line-height:1.2;font-weight:720;font-stretch:87%;text-transform:uppercase;letter-spacing:.1em;color:var(--tinta)}
+#oh-app .oh-tinta{font-family:var(--pluma);font-weight:400;color:var(--carbon);font-size:1.14em;line-height:1.3}
+#oh-app .oh-guia-txt{font-family:var(--pluma);color:var(--guia);font-size:1.06em}
+#oh-app .oh-imperativo{font-family:var(--imp);font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(54px,8.4vw,96px);line-height:.84;letter-spacing:-.004em;color:var(--tinta)}
+#oh-app .oh-intro{max-width:52ch;margin-top:16px;font-size:18px;line-height:1.5;color:var(--tinta-2)}
+#oh-app .oh-hoja{position:relative;padding:calc(14px + clamp(34px,5vw,72px)) clamp(16px,4.2vw,56px) clamp(56px,7vw,104px);background-color:var(--hoja);background-image:var(--papel)}
+#oh-app .oh-hoja--canario{background-color:var(--canario)}
+#oh-app .oh-perfo::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:radial-gradient(circle,var(--tras,var(--tinta)) 3.1px,transparent 3.7px) 7px 50%/15px 14px repeat-x;pointer-events:none}
+#oh-app .oh-perfo::after{content:"";position:absolute;left:0;right:0;top:14px;border-top:1.5px dashed rgba(20,20,20,.22);pointer-events:none}
+#oh-app .oh-marco{max-width:1240px;margin:0 auto}
+#oh-app .oh-sello{display:inline-grid;place-items:center;padding:7px 12px 6px;border:3px solid currentColor;border-radius:5px;outline:1.5px solid currentColor;outline-offset:2.5px;
+color:var(--rojo);font-family:var(--imp);font-weight:900;font-stretch:72%;font-size:22px;line-height:.95;text-transform:uppercase;letter-spacing:.07em;text-align:center;
+transform:rotate(-8deg);-webkit-mask-image:var(--tinta-sello);mask-image:var(--tinta-sello);-webkit-mask-size:220px;mask-size:220px;pointer-events:none;user-select:none}
+#oh-app .oh-sello small{display:block;font-size:.56em;letter-spacing:.12em;margin-top:3px}
+#oh-app .oh-sello.se-sella{animation:oh-sellar .42s var(--sale) both}
+@keyframes oh-sellar{0%{opacity:0;transform:rotate(-17deg) scale(1.9);filter:blur(2px)}55%{opacity:1;transform:rotate(-7deg) scale(.95);filter:blur(0)}100%{opacity:1;transform:rotate(-8deg) scale(1)}}
+#oh-app :is(.oh-hoja--canario,.oh-orden__hoja) :is(.oh-sello,.oh-folio b){color:var(--rojo-hondo)}
+#oh-app :is(.oh-hoja--canario,.oh-orden__hoja){--guia:#6a5717}
+#oh-app .oh-boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 22px;border:2.5px solid var(--tinta);border-radius:3px;background:var(--hoja);color:var(--tinta);
+font-family:var(--imp);font-size:16px;line-height:1.1;font-weight:820;font-stretch:84%;text-transform:uppercase;letter-spacing:.07em;text-decoration:none;text-align:center;
+box-shadow:0 1px 0 rgba(20,20,20,.22),0 8px 16px -10px rgba(20,20,20,.55);transition:transform .2s var(--sale),box-shadow .2s var(--sale),background-color .2s}
+#oh-app .oh-boton:hover{transform:translateY(-2px);box-shadow:0 2px 0 rgba(20,20,20,.2),0 14px 24px -12px rgba(20,20,20,.6)}
+#oh-app .oh-boton:active{transform:translateY(1px);box-shadow:0 1px 0 rgba(20,20,20,.2),0 4px 8px -6px rgba(20,20,20,.5)}
+#oh-app .oh-boton--rojo{background:var(--rojo);border-color:var(--rojo-hondo);color:#fff}
+#oh-app .oh-boton--rojo:hover{background:#c21f17}
+#oh-app .oh-boton--tinta{background:var(--tinta);border-color:var(--tinta);color:var(--hoja)}
+#oh-app .oh-boton--canario{background:var(--canario);border-color:var(--canario);color:var(--tinta)}
+#oh-app .oh-boton svg{width:21px;height:21px;flex:none}
+#oh-app .oh-enlace{display:inline-flex;align-items:center;gap:8px;min-height:48px;font-weight:760;font-stretch:87%;text-transform:uppercase;letter-spacing:.07em;font-size:16px;text-decoration:underline;text-decoration-thickness:2px}
+#oh-app .oh-icono{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#oh-app .oh-casilla{position:relative;display:grid;place-items:center;width:30px;height:30px;flex:none;border:2.5px solid var(--tinta);background:rgba(255,255,255,.4)}
+#oh-app .oh-casilla svg{position:absolute;left:-2px;top:-8px;width:36px;height:36px;overflow:visible}
+#oh-app .oh-casilla path{fill:none;stroke:var(--carbon);stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:0;transition:stroke-dashoffset .36s var(--sale),stroke-opacity 0s .36s}
+#oh-app input:checked + .oh-casilla path,#oh-app input:checked ~ .oh-casilla path{stroke-dashoffset:0;stroke-opacity:1;transition:stroke-dashoffset .36s var(--sale),stroke-opacity 0s}
+#oh-app input:focus-visible + .oh-casilla,#oh-app input:focus-visible ~ .oh-casilla{outline:3px solid var(--carbon);outline-offset:3px}
+#oh-app .oh-marcable{position:relative;cursor:pointer}
+#oh-app .oh-marcable > input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+#oh-app .oh-circulos{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+#oh-app .oh-opcion{position:relative;display:inline-grid;place-items:center;min-height:50px;min-width:64px;padding:6px 16px;cursor:pointer;font-weight:860;font-stretch:72%;font-size:25px;line-height:1;text-transform:uppercase;letter-spacing:.02em}
+#oh-app .oh-opcion > input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+#oh-app .oh-opcion svg{position:absolute;left:-8px;top:-4px;width:calc(100% + 16px);height:calc(100% + 8px);overflow:visible;pointer-events:none}
+#oh-app .oh-opcion path{fill:none;stroke:var(--carbon);stroke-width:2.8;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:0;transition:stroke-dashoffset .46s var(--sale),stroke-opacity 0s .46s}
+#oh-app .oh-opcion input:checked ~ svg path{stroke-dashoffset:0;stroke-opacity:1;transition:stroke-dashoffset .46s var(--sale),stroke-opacity 0s}
+#oh-app .oh-opcion input:checked ~ span{color:var(--carbon)}
+#oh-app .oh-opcion input:focus-visible ~ span{outline:3px solid var(--carbon);outline-offset:6px}
+#oh-app .oh-opcion--chica{font-size:19px;min-height:46px;padding:6px 12px}
+#oh-app .oh-lomo{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:var(--lomo);padding:6px clamp(14px,4vw,48px);background:var(--tinta);color:var(--hoja)}
+#oh-app .oh-marca{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+#oh-app .oh-marca b{font-weight:880;font-stretch:74%;font-size:21px;letter-spacing:.03em;text-transform:uppercase}
+#oh-app .oh-marca span{margin-top:4px;font-size:11.5px;font-weight:640;font-stretch:87%;letter-spacing:.11em;text-transform:uppercase;color:#d8d3c4}
+#oh-app .oh-nav{display:flex;align-items:center;gap:clamp(10px,2vw,28px)}
+#oh-app .oh-nav a:not(.oh-mi-orden){display:none;font-size:14px;font-weight:700;font-stretch:87%;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;padding:12px 2px;color:#efe9d8}
+#oh-app .oh-nav a:not(.oh-mi-orden):hover{color:var(--canario)}
+#oh-app .oh-mi-orden{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:6px 14px;border-radius:3px;background:var(--canario);color:var(--tinta);text-decoration:none;font-size:14px;font-weight:820;font-stretch:84%;letter-spacing:.08em;text-transform:uppercase}
+#oh-app .oh-mi-orden output{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 6px;border-radius:12px;background:var(--tinta);color:var(--canario);font-size:14px;font-weight:800;font-stretch:90%;letter-spacing:0;font-variant-numeric:tabular-nums}
+@media (min-width:860px){#oh-app .oh-nav a:not(.oh-mi-orden){display:inline-block}}
+#oh-app .oh-portada{--tras:var(--tinta);padding-top:calc(14px + clamp(18px,3vw,36px));padding-bottom:clamp(40px,6vw,88px)}
+#oh-app .oh-portada__cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 28px;padding-bottom:12px;border-bottom:2.5px solid var(--tinta)}
+#oh-app .oh-membrete{display:none}
+#oh-app .oh-membrete b{display:block;font-weight:900;font-stretch:70%;font-size:26px;line-height:1;text-transform:uppercase;letter-spacing:.02em}
+#oh-app .oh-membrete span{display:block;margin-top:4px;font-size:13px;font-weight:620;font-stretch:87%;letter-spacing:.09em;text-transform:uppercase}
+#oh-app .oh-folio{display:flex;align-items:baseline;gap:8px;font-weight:760;font-stretch:87%;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+#oh-app .oh-folio b{color:var(--rojo);font-weight:800;font-stretch:96%;font-size:25px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+#oh-app .oh-fecha{display:flex;align-items:baseline;gap:10px}
+#oh-app .oh-fecha .oh-tinta{font-size:21px;line-height:1;border-bottom:1.5px solid var(--regla);padding:0 6px 2px}
+#oh-app .oh-portada__cuerpo{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"titulo" "lead" "forma" "acciones" "foto";gap:0;margin-top:clamp(20px,3vw,34px)}
+#oh-app .oh-portada h1{grid-area:titulo}
+#oh-app .oh-portada__lead{grid-area:lead;max-width:46ch;margin-top:14px;font-size:17.5px;line-height:1.45;color:var(--tinta-2)}
+#oh-app .oh-portada__lead strong{color:var(--tinta);font-weight:700}
+#oh-app .oh-portada__forma{grid-area:forma;margin-top:6px}
+#oh-app .oh-portada__acciones{grid-area:acciones;display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-top:22px}
+#oh-app .oh-portada__acciones .oh-boton{flex:1 1 260px}
+#oh-app .oh-grupo{border:0;margin:0;padding:0;min-width:0}
+#oh-app .oh-grupo__cab{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:12px 2px 8px}
+#oh-app .oh-renglon{display:grid;grid-template-columns:30px 72px minmax(0,1fr);align-items:center;gap:14px;min-height:72px;padding:8px 2px;border-top:1.5px solid var(--regla);transition:background-color .2s}
+#oh-app .oh-renglon:last-child{border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-renglon:hover{background:rgba(255,255,255,.24)}
+#oh-app .oh-renglon img{width:72px;height:54px;object-fit:cover;border:2px solid var(--tinta);filter:saturate(1.05)}
+#oh-app .oh-renglon__txt b{display:block;font-weight:860;font-stretch:72%;font-size:23px;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+#oh-app .oh-renglon__txt span{display:block;margin-top:4px;font-size:13.5px;font-weight:620;font-stretch:90%;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2)}
+#oh-app .oh-renglon input:checked ~ .oh-renglon__txt b{color:var(--carbon)}
+#oh-app .oh-modo{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding:10px 2px 10px;border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-portada__foto{grid-area:foto;position:relative;justify-self:center;width:min(100%,520px);margin:30px 0 10px;transform:rotate(1.4deg)}
+#oh-app .oh-foto-marco{position:relative;background:#fffef9;padding:9px 9px 40px;box-shadow:0 2px 3px rgba(20,20,20,.16),0 26px 44px -22px rgba(20,20,20,.6)}
+#oh-app .oh-foto-marco img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#d9d4c4}
+#oh-app .oh-foto-marco figcaption{position:absolute;left:14px;right:96px;bottom:7px;font-family:var(--pluma);color:var(--carbon);font-size:19px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#oh-app .oh-foto-marco.cambia{animation:oh-foto .48s var(--sale)}
+@keyframes oh-foto{0%{opacity:.2;transform:translate(-10px,16px) rotate(-2.5deg)}100%{opacity:1;transform:none}}
+#oh-app .oh-clip{position:absolute;top:-30px;left:50%;width:78px;height:56px;margin-left:-39px;z-index:3;filter:drop-shadow(0 3px 2px rgba(0,0,0,.3))}
+#oh-app .oh-portada__foto .oh-sello{position:absolute;right:-10px;bottom:24px;z-index:4;font-size:21px;background:rgba(255,254,249,.0)}
+#oh-app .oh-maquinas{--tras:var(--canario)}
+#oh-app .oh-tarjetero{margin-top:clamp(28px,4vw,44px)}
+#oh-app .oh-pestanas{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 2px;margin:0 -2px;position:relative;z-index:6}
+#oh-app .oh-pestanas::-webkit-scrollbar{display:none}
+#oh-app .oh-pestana{flex:none;min-height:48px;padding:12px clamp(10px,2.6vw,18px) 10px;border:2px solid var(--tinta);border-bottom:0;border-radius:9px 9px 0 0;background:#e6e0cd;color:var(--tinta);
+font-family:var(--imp);font-size:14.5px;line-height:1;font-weight:800;font-stretch:78%;text-transform:uppercase;letter-spacing:.05em;transition:background-color .2s,transform .2s var(--sale)}
+#oh-app .oh-pestana:hover{background:#efe9d6}
+#oh-app .oh-pestana[aria-selected="true"]{background:var(--ficha);transform:translateY(2px)}
+#oh-app .oh-pestana .oh-tinta{font-size:15px;margin-left:6px;color:var(--carbon)}
+#oh-app .oh-fichas{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 0 22px;margin:0 calc(-1 * clamp(16px,4.2vw,56px));padding-inline:clamp(16px,4.2vw,56px);scroll-padding-inline:clamp(16px,4.2vw,56px)}
+#oh-app .oh-fichas::-webkit-scrollbar{display:none}
+#oh-app .oh-ficha{position:relative;flex:0 0 min(88%,560px);scroll-snap-align:start;display:grid;gap:18px;align-content:start;padding:16px 16px 22px;border:2px solid var(--tinta);background-color:var(--ficha);
+box-shadow:0 2px 2px rgba(20,20,20,.1),0 28px 46px -30px rgba(20,20,20,.55)}
+#oh-app .oh-ficha__num{position:absolute;top:12px;right:14px;z-index:2;padding:2px 6px;background:var(--ficha);font-weight:800;font-stretch:96%;font-size:16px;letter-spacing:.08em;color:var(--rojo);font-variant-numeric:tabular-nums}
+#oh-app .oh-ficha__foto{position:relative;display:block;width:100%;padding:0;border:2px solid var(--tinta);background:#d9d4c4;overflow:hidden;cursor:zoom-in}
+#oh-app .oh-ficha__foto img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s var(--sale)}
+#oh-app .oh-ficha__foto:hover img{transform:scale(1.035)}
+#oh-app .oh-ficha__foto > span{position:absolute;right:8px;bottom:8px;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 10px;background:var(--tinta);color:var(--hoja);font-size:13px;font-weight:760;font-stretch:87%;letter-spacing:.08em;text-transform:uppercase}
+#oh-app .oh-ficha__foto > span svg{width:17px;height:17px}
+#oh-app .oh-ficha__datos{position:relative;display:grid;align-content:start;gap:14px;padding:4px 2px 0;background-image:repeating-linear-gradient(to bottom,transparent 0 31px,var(--renglon) 31px 32px);background-position:0 6px}
+#oh-app .oh-ficha h3{font-weight:900;font-stretch:64%;font-size:clamp(40px,4.4vw,60px);line-height:.88;text-transform:uppercase;letter-spacing:.005em;padding-right:64px}
+#oh-app .oh-ficha__tipo{font-size:14px;font-weight:700;font-stretch:87%;letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2);margin-top:-4px}
+#oh-app .oh-ficha__para{font-size:17px;line-height:1.5;max-width:46ch}
+#oh-app .oh-tabla{display:grid;border-top:2px solid var(--tinta)}
+#oh-app .oh-tabla > div{display:grid;grid-template-columns:minmax(96px,34%) minmax(0,1fr);gap:12px;align-items:baseline;padding:8px 0 7px;border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-tabla dt{font-size:12px;font-weight:740;font-stretch:87%;letter-spacing:.1em;text-transform:uppercase}
+#oh-app .oh-tabla dd{font-family:var(--pluma);font-size:19px;line-height:1.3;color:var(--carbon)}
+#oh-app .oh-tabla dd.oh-vacio{color:var(--guia);font-size:17px}
+#oh-app .oh-ficha__acciones{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:4px}
+#oh-app .oh-ficha__acciones .oh-boton{flex:1 1 220px}
+#oh-app [data-agregar][aria-pressed="true"]{background:var(--hoja);color:var(--tinta);border-color:var(--tinta)}
+#oh-app .oh-ficha .oh-sello{position:absolute;right:10px;bottom:78px;font-size:20px;opacity:0;visibility:hidden;z-index:2}
+#oh-app .oh-ficha.en-orden .oh-ficha__datos .oh-sello{opacity:1;visibility:visible}
+#oh-app .oh-deslice{display:flex;align-items:center;gap:8px;margin-top:2px;font-size:13px;font-weight:700;font-stretch:87%;letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2)}
+#oh-app .oh-guia{--tras:var(--hoja);background-color:#efeadb}
+#oh-app .oh-guia__rejilla{display:grid;gap:clamp(26px,4vw,40px)}
+#oh-app .oh-trabajos{display:grid;margin-top:22px}
+#oh-app .oh-trabajo{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:14px;min-height:58px;padding:8px 2px;border-top:1.5px solid var(--regla)}
+#oh-app .oh-trabajo:last-child{border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-trabajo span:last-child{font-size:19px;font-weight:600;font-stretch:92%;line-height:1.25}
+#oh-app .oh-trabajo input:checked ~ span:last-child{font-family:var(--pluma);font-weight:400;color:var(--carbon);font-size:21px}
+#oh-app .oh-receta{position:relative;align-self:start;border:2.5px solid var(--tinta);background-color:var(--ficha);background-image:var(--papel);padding:18px 18px 20px;min-height:240px}
+#oh-app .oh-receta__cab{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:2px solid var(--tinta)}
+#oh-app .oh-receta__vacio{padding:22px 0 6px;max-width:34ch}
+#oh-app .oh-receta__fila{position:relative;display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px 16px;align-items:start;padding:14px 0;border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-receta__fila img{width:88px;height:66px;object-fit:cover;border:2px solid var(--tinta)}
+#oh-app .oh-receta__fila b{display:block;font-weight:880;font-stretch:70%;font-size:25px;text-wrap:balance;line-height:.95;text-transform:uppercase}
+#oh-app .oh-receta__fila p{margin-top:5px;font-family:var(--pluma);color:var(--carbon);font-size:17px;line-height:1.3}
+#oh-app .oh-receta__fila .oh-boton{grid-column:2;justify-self:start;min-height:46px;font-size:14px;padding:10px 16px}
+#oh-app .oh-receta__fila .oh-sello{position:absolute;left:-6px;top:auto;right:auto;bottom:calc(100% - 92px);font-size:14px;padding:5px 8px 4px}
+#oh-app .oh-receta__nota{margin-top:14px;font-size:16px;color:var(--tinta-2)}
+#oh-app .oh-orden{--tras:#efeadb}
+#oh-app .oh-orden__rejilla{display:grid;gap:30px}
+#oh-app .oh-orden__pila{display:grid;position:relative}
+#oh-app .oh-orden__pila > *{grid-area:1/1}
+#oh-app .oh-orden__hoja{position:relative;z-index:2;background-color:var(--canario);background-image:var(--papel);padding:20px clamp(16px,3vw,36px) 26px;border:1.5px solid rgba(20,20,20,.35);
+box-shadow:0 2px 3px rgba(20,20,20,.14),0 34px 60px -34px rgba(20,20,20,.6);transform-origin:12% 0}
+#oh-app .oh-orden__hoja::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:radial-gradient(circle,var(--hoja) 3px,transparent 3.6px) 7px 50%/15px 12px repeat-x}
+#oh-app .oh-orden__cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding:14px 0 14px;border-bottom:2.5px solid var(--tinta)}
+#oh-app .oh-orden__cab .oh-imperativo{font-size:clamp(46px,6.4vw,80px)}
+#oh-app .oh-estado{display:flex;align-items:baseline;gap:10px}
+#oh-app .oh-estado [data-estado]{font-family:var(--pluma);font-size:21px;color:var(--guia)}
+#oh-app .oh-estado [data-estado].va{color:var(--carbon)}
+#oh-app .oh-f{position:relative;display:grid;gap:8px;min-width:0;padding:14px 0 14px;border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-f__dos{display:grid;gap:14px}
+#oh-app .oh-chips{display:flex;flex-wrap:wrap;gap:4px 22px}
+#oh-app .oh-chip{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:4px 4px 4px 0;font-weight:820;font-stretch:74%;font-size:21px;line-height:1;text-transform:uppercase}
+#oh-app .oh-chip input:checked ~ span:last-child{color:var(--carbon)}
+#oh-app .oh-entrada{display:block;width:100%;min-height:50px;padding:6px 4px 4px;border:0;border-bottom:2px dotted rgba(20,20,20,.55);border-radius:0;background:transparent;box-shadow:none;
+font-family:var(--pluma);font-size:22px;line-height:1.3;color:var(--carbon);-webkit-appearance:none;appearance:none;outline-offset:2px;transition:background-color .2s,border-color .2s}
+#oh-app .oh-entrada::placeholder{color:var(--guia);opacity:1}
+#oh-app .oh-entrada[type=date]:invalid{color:var(--guia)}
+#oh-app .oh-entrada:focus{border-bottom:2px solid var(--carbon);background:rgba(255,255,255,.35)}
+#oh-app textarea.oh-entrada{resize:vertical;min-height:84px;background-image:repeating-linear-gradient(to bottom,transparent 0 33px,rgba(20,20,20,.28) 33px 34px);line-height:34px;padding-top:0}
+#oh-app select.oh-entrada{padding-right:30px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%231f3a9e' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 4px center;background-size:20px}
+#oh-app .oh-duracion{display:grid;grid-template-columns:minmax(70px,96px) minmax(0,1fr);gap:12px}
+#oh-app .oh-ubicar{display:inline-flex;align-items:center;gap:8px;justify-self:start;min-height:44px;padding:6px 12px;border:2px solid var(--tinta);border-radius:3px;background:rgba(255,255,255,.4);font-size:14px;font-weight:760;font-stretch:87%;letter-spacing:.07em;text-transform:uppercase}
+#oh-app .oh-ubicar:hover{background:rgba(255,255,255,.7)}
+#oh-app .oh-ubicar[aria-busy="true"]{opacity:.6;cursor:progress}
+#oh-app [data-ubic-estado]{font-family:var(--pluma);color:var(--carbon);font-size:18px;min-height:0}
+#oh-app [data-ubic-estado].mal{color:var(--tinta-2)}
+#oh-app .oh-f--trabajo .oh-tinta{font-size:20px}
+#oh-app .oh-falta{display:none;justify-self:start;margin-top:4px;font-size:16px;transform:rotate(-3deg)}
+#oh-app .oh-f.tiene-falta .oh-falta{display:inline-grid;animation:oh-sellar .4s var(--sale) both}
+#oh-app .oh-orden__pie{display:grid;gap:12px;padding-top:22px}
+#oh-app .oh-orden__pie .oh-boton{min-height:62px;font-size:17px}
+#oh-app .oh-orden__pie p{font-size:16px;color:var(--tinta-2)}
+#oh-app .oh-solo-renta[hidden]{display:none!important}
+#oh-app .oh-sello--completa{position:absolute;right:clamp(12px,3vw,36px);top:118px;font-size:24px;opacity:0;visibility:hidden}
+#oh-app .oh-orden__hoja.completa .oh-sello--completa{opacity:1;visibility:visible}
+#oh-app .oh-sello--enviada{position:absolute;left:50%;bottom:150px;margin-left:-150px;width:300px;font-size:64px;padding:14px 18px 10px;border-width:5px;outline-width:2.5px;opacity:0;visibility:hidden;z-index:5}
+#oh-app .oh-orden__hoja.enviada .oh-sello--enviada{opacity:1;visibility:visible;animation:oh-sellar .5s var(--sale) both}
+#oh-app .oh-orden__hoja.arrancada{animation:oh-arrancar .95s cubic-bezier(.55,0,.75,.2) forwards;pointer-events:none}
+@keyframes oh-arrancar{0%{transform:none}18%{transform:rotate(-1.6deg) translate(4px,10px)}100%{transform:rotate(-14deg) translate(-12vw,120vh);opacity:.9}}
+#oh-app .oh-orden__hoja.nueva{animation:oh-nueva .6s var(--sale) both}
+@keyframes oh-nueva{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+#oh-app .oh-talon{position:relative;z-index:1;align-self:end;background-color:var(--hoja);background-image:var(--papel);padding:30px clamp(16px,3vw,36px) 28px;border:1.5px solid rgba(20,20,20,.3);box-shadow:0 2px 3px rgba(20,20,20,.12),0 26px 44px -30px rgba(20,20,20,.5)}
+#oh-app .oh-talon[hidden]{display:none}
+#oh-app .oh-talon h3{font-weight:900;font-stretch:64%;font-size:clamp(44px,6vw,72px);line-height:.86;text-transform:uppercase}
+#oh-app .oh-talon__datos{margin-top:12px;font-size:17px;color:var(--tinta-2)}
+#oh-app .oh-talon__txt{margin-top:16px;padding-top:12px;border-top:2px solid var(--tinta);max-width:44ch;font-size:17px;line-height:1.5}
+#oh-app .oh-talon:focus{outline:none}
+#oh-app .oh-talon{scroll-margin-top:calc(var(--lomo) + 28px)}
+#oh-app .oh-talon::before{content:"";position:absolute;left:0;right:0;top:-7px;height:14px;background:radial-gradient(circle,#efeadb 3.1px,transparent 3.7px) 7px 50%/15px 14px repeat-x}
+#oh-app .oh-talon__acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+#oh-app .oh-talon__acciones .oh-boton{flex:1 1 240px}
+#oh-app .oh-talon .oh-sello{position:absolute;right:16px;top:18px;font-size:26px}
+#oh-app .oh-copia{position:relative;background-color:var(--rosa);background-image:var(--papel);padding:24px 22px 26px;border:1.5px solid rgba(20,20,20,.3);transform:rotate(.7deg);box-shadow:0 2px 3px rgba(20,20,20,.12),0 26px 44px -30px rgba(20,20,20,.5)}
+#oh-app .oh-copia__cab{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding-bottom:10px;border-bottom:2px solid var(--tinta)}
+#oh-app .oh-copia pre{margin:14px 0 0;white-space:pre-wrap;word-break:break-word;font-family:var(--pluma);font-size:18.5px;line-height:1.5;color:var(--carbon);text-shadow:0 0 .7px rgba(31,58,158,.55)}
+#oh-app .oh-copia__nota{margin-top:14px;font-size:16px;color:var(--tinta-2)}
+#oh-app .oh-copia .oh-sello{position:absolute;right:14px;bottom:70px;font-size:26px;opacity:0;visibility:hidden}
+#oh-app .oh-copia.enviada .oh-sello{opacity:1;visibility:visible}
+#oh-app .oh-bitacora{--tras:var(--hoja)}
+#oh-app .oh-bitacora__rejilla{display:grid;gap:clamp(48px,6vw,64px)}
+#oh-app .oh-pasos{margin-top:24px;border-top:2.5px solid var(--tinta)}
+#oh-app .oh-pasos li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-pasos__n{display:grid;place-items:center;width:44px;height:44px;border:2.5px solid var(--tinta);border-radius:50%;font-weight:880;font-stretch:80%;font-size:21px}
+#oh-app .oh-pasos b{display:block;font-weight:860;font-stretch:76%;font-size:24px;line-height:1.05;text-transform:uppercase}
+#oh-app .oh-pasos p{margin-top:6px;font-size:17px;line-height:1.5;color:var(--tinta-2);max-width:48ch}
+#oh-app .oh-preguntas{margin-top:24px;border-top:2.5px solid var(--tinta)}
+#oh-app .oh-preguntas details{border-bottom:1.5px solid var(--regla)}
+#oh-app .oh-preguntas summary{display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:14px;align-items:center;min-height:62px;padding:12px 0;cursor:pointer;list-style:none;font-weight:780;font-stretch:84%;font-size:20px;line-height:1.2}
+#oh-app .oh-preguntas summary::-webkit-details-marker{display:none}
+#oh-app .oh-preguntas summary svg{width:26px;height:26px;transition:transform .3s var(--sale)}
+#oh-app .oh-preguntas details[open] summary svg{transform:rotate(45deg)}
+#oh-app .oh-preguntas summary:hover{color:var(--carbon)}
+#oh-app .oh-preguntas details p{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:0 0 18px;font-size:17px;line-height:1.55;max-width:58ch}
+#oh-app .oh-preguntas details p::before{content:"R:";font-family:var(--pluma);font-size:20px;line-height:1.3;color:var(--carbon)}
+#oh-app .oh-carton{position:relative;padding:clamp(64px,8vw,112px) clamp(16px,4.2vw,56px) 28px;background-color:var(--carton);background-image:var(--papel);color:var(--hoja)}
+#oh-app .oh-carton .oh-imperativo{color:var(--canario)}
+#oh-app .oh-carton__tel{display:inline-block;margin-top:18px;font-weight:900;font-stretch:62%;font-size:clamp(64px,11vw,96px);line-height:.9;letter-spacing:.01em;text-decoration:none;color:var(--hoja);font-variant-numeric:tabular-nums}
+#oh-app .oh-carton__tel:hover{color:var(--canario)}
+#oh-app .oh-carton__txt{margin-top:16px;max-width:46ch;font-size:18px;color:#d9d3c2}
+#oh-app .oh-carton__acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+#oh-app .oh-carton__acciones .oh-boton{flex:1 1 240px;max-width:340px}
+#oh-app .oh-pie{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:clamp(56px,7vw,96px);padding-top:18px;border-top:1.5px solid rgba(247,244,234,.2);font-size:16px;color:#bdb6a3}
+#oh-app .oh-pie a{color:var(--hoja);font-weight:700}
+#oh-app .oh-dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;background:var(--tinta);color:var(--hoja);border-radius:6px;
+box-shadow:0 18px 34px -14px rgba(0,0,0,.65);transform:translateY(calc(100% + 24px));transition:transform .45s var(--sale);pointer-events:none}
+#oh-app .oh-dock.ver{transform:none;pointer-events:auto}
+#oh-app .oh-dock__info{display:grid;min-width:0;flex:1;line-height:1.15}
+#oh-app .oh-dock__info b{font-size:13px;font-weight:780;font-stretch:87%;letter-spacing:.1em;text-transform:uppercase;color:var(--canario)}
+#oh-app .oh-dock__info span{font-family:var(--pluma);font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#oh-app .oh-dock .oh-boton{min-height:46px;padding:8px 16px;font-size:14px;box-shadow:none}
+@media (min-width:760px){#oh-app .oh-dock{left:auto;right:24px;bottom:24px;width:390px}}
+#oh-app .oh-visor{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(17,16,13,.96);color:var(--hoja);overflow:hidden}
+#oh-app .oh-visor::backdrop{background:rgba(17,16,13,.7)}
+#oh-app .oh-visor[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#oh-app .oh-visor__barra{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}
+#oh-app .oh-visor__barra b{font-weight:880;font-stretch:72%;font-size:24px;text-transform:uppercase}
+#oh-app .oh-visor__lienzo{position:relative;overflow:hidden;touch-action:none;display:grid;place-items:center;cursor:zoom-in}
+#oh-app .oh-visor__lienzo.zoom{cursor:grab}
+#oh-app .oh-visor__lienzo.zoom:active{cursor:grabbing}
+#oh-app .oh-visor__lienzo img{max-width:min(100%,1100px);max-height:100%;object-fit:contain;transform-origin:0 0;will-change:transform;user-select:none;-webkit-user-drag:none}
+#oh-app .oh-visor__ctrl{display:flex;justify-content:center;gap:10px;padding:12px 14px calc(14px + env(safe-area-inset-bottom,0px))}
+#oh-app .oh-visor__btn{display:inline-grid;place-items:center;min-width:52px;height:52px;padding:0 14px;border:2px solid rgba(247,244,234,.5);border-radius:3px;background:transparent;color:var(--hoja);font-size:14px;font-weight:760;font-stretch:87%;letter-spacing:.08em;text-transform:uppercase}
+#oh-app .oh-visor__btn:hover{background:rgba(247,244,234,.12)}
+#oh-app .oh-visor__btn svg{width:22px;height:22px}
+@media (max-width:599px){
+#oh-app .oh-ficha__datos{position:static}
+#oh-app .oh-ficha .oh-sello{top:30px;left:28px;right:auto;bottom:auto}
+}
+@media (max-width:479px){
+#oh-app .oh-foto-marco figcaption{right:14px}
+#oh-app .oh-portada__foto .oh-sello{bottom:58px;right:-6px}
+}
+@media (min-width:760px){
+#oh-app .oh-membrete{display:block}
+#oh-app .oh-f__dos{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px}
+#oh-app .oh-receta__fila img{width:104px;height:78px}
+}
+@media (min-width:1080px){
+#oh-app .oh-portada__cuerpo{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);grid-template-areas:"titulo foto" "lead foto" "forma foto" "acciones foto";column-gap:clamp(40px,5vw,80px);align-items:start}
+#oh-app .oh-portada__foto{align-self:center;justify-self:end;width:100%;max-width:540px;margin:24px 0 0;grid-row:1 / span 4}
+#oh-app .oh-portada__foto .oh-sello{font-size:24px;right:-18px}
+#oh-app .oh-portada__acciones .oh-boton{flex:0 1 auto}
+#oh-app .oh-maquinas__cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:end}
+#oh-app .oh-fichas{display:grid;overflow:visible;margin:0;padding:0 26px 30px 0;scroll-snap-type:none}
+#oh-app .oh-ficha{grid-area:1/1;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:36px;padding:22px 22px 26px;
+transform:translate(calc(var(--d,0) * 14px),calc(var(--d,0) * 14px));z-index:calc(10 - var(--d,0));transition:transform .55s var(--sale),filter .4s,box-shadow .4s}
+#oh-app .oh-ficha:not(.activa){pointer-events:none;filter:brightness(calc(1 - var(--d,0) * .035))}
+#oh-app .oh-ficha:not(.activa) > *{visibility:hidden}
+#oh-app .oh-ficha.activa{box-shadow:0 2px 2px rgba(20,20,20,.12),0 34px 60px -32px rgba(20,20,20,.6)}
+#oh-app .oh-ficha.llega{animation:oh-llega .5s var(--sale)}
+#oh-app .oh-deslice{display:none}
+#oh-app .oh-guia__rejilla{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:clamp(40px,5vw,80px)}
+#oh-app .oh-receta{position:sticky;top:calc(var(--lomo) + 24px);margin-top:12px}
+#oh-app .oh-orden__rejilla{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);align-items:start;column-gap:clamp(28px,4vw,56px)}
+#oh-app .oh-copia{position:sticky;top:calc(var(--lomo) + 28px);margin-top:46px}
+#oh-app .oh-bitacora__rejilla{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(40px,5vw,88px)}
+}
+@keyframes oh-llega{0%{transform:translate(-26px,18px) rotate(-1.2deg)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){
+#oh-app *,#oh-app *::before,#oh-app *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+<div id="oh-app" data-raiz="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/">
+<header class="oh-lomo">
+<a class="oh-marca" href="#oh-inicio"><b>Óscar Herrera</b><span>Maquinaria · renta y venta</span></a>
+<nav class="oh-nav" aria-label="Secciones">
+<a href="#oh-maquinas">Máquinas</a>
+<a href="#oh-guia">¿Cuál me sirve?</a>
+<a href="#oh-preguntas">Preguntas</a>
+<a class="oh-mi-orden" href="#oh-orden">Mi orden <output data-cuenta aria-label="equipos en tu orden">0</output></a>
+</nav>
+</header>
+<main>
+<section class="oh-hoja oh-hoja--canario oh-perfo oh-portada" id="oh-inicio" aria-labelledby="oh-portada-t">
+<div class="oh-marco">
+<div class="oh-portada__cab">
+<p class="oh-membrete"><b>Óscar Herrera</b><span>Renta y venta de maquinaria · Edomex y CDMX</span></p>
+<p class="oh-folio">Orden Nº <b data-folio>0000-0000</b></p>
+<p class="oh-fecha"><span class="oh-etq">Fecha</span><span class="oh-tinta" data-hoy>&nbsp;</span></p>
+</div>
+<div class="oh-portada__cuerpo">
+<h1 class="oh-imperativo" id="oh-portada-t">Elige tu equipo</h1>
+<p class="oh-portada__lead">Retroexcavadoras y compactadora de Óscar Herrera, <strong>en renta o venta</strong> para tu obra en el Estado de México y la CDMX. Marca lo que necesitas y manda tu orden por WhatsApp.</p>
+<figure class="oh-portada__foto">
+<svg class="oh-clip" viewBox="0 0 78 56" aria-hidden="true"><path d="M24 30V12a7 7 0 0 1 7-7h16a7 7 0 0 1 7 7v18" fill="none" stroke="#a7acb1" stroke-width="3.4" stroke-linecap="round"/><path d="M28 30V15a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v15" fill="none" stroke="#6d7277" stroke-width="2"/><path d="M6 27h66l-7 25H13z" fill="#1b1b1b"/><path d="M11 31h56" stroke="#4b4b4b" stroke-width="2"/></svg>
+<div class="oh-foto-marco" data-foto-marco>
+<img data-foto-portada src="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/fotos/case-590.webp" srcset="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/fotos/case-590.webp 545w, https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/fotos/case-590@2x.webp 1090w" sizes="(min-width:1080px) 520px, 92vw" width="1090" height="804" alt="Retroexcavadora CASE 590 Super L de Óscar Herrera" fetchpriority="high" decoding="async">
+<figcaption data-foto-pie>CASE 590 Super L · turbo 4x4</figcaption>
+</div>
+<span class="oh-sello">Disponible<small>renta o venta</small></span>
+</figure>
+<div class="oh-portada__forma">
+<div class="oh-grupo" role="group" aria-labelledby="oh-g-equipo">
+<div class="oh-grupo__cab"><span class="oh-etq" id="oh-g-equipo">Equipo</span><span class="oh-guia-txt">marca uno o varios</span></div>
+<div class="oh-renglones">
+<label class="oh-renglon oh-marcable" data-vista="case"><input type="checkbox" data-equipo="case"><span class="oh-casilla"><svg viewBox="0 0 36 36" aria-hidden="true"><path pathLength="1" d="M7 19.5c2.6 1.9 5 4.6 7 8 3.8-7.6 9-14 15.5-18.8"/></svg></span><img src="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/fotos/case-590.webp" width="545" height="402" alt="" loading="lazy" decoding="async"><span class="oh-renglon__txt"><b>CASE 590 Super L</b><span>Retroexcavadora · turbo 4x4</span></span></label>
+<label class="oh-renglon oh-marcable" data-vista="cat"><input type="checkbox" data-equipo="cat"><span class="oh-casilla"><svg viewBox="0 0 36 36" aria-hidden="true"><path pathLength="1" d="M7 19.5c2.6 1.9 5 4.6 7 8 3.8-7.6 9-14 15.5-18.8"/></svg></span><img src="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/fotos/cat-420d.webp" width="550" height="518" alt="" loading="lazy" decoding="async"><span class="oh-renglon__txt"><b>CAT 420D</b><span>Retroexcavadora</span></span></label>
+<label class="oh-renglon oh-marcable" data-vista="rodillo"><input type="checkbox" data-equipo="rodillo"><span class="oh-casilla"><svg viewBox="0 0 36 36" aria-hidden="true"><path pathLength="1" d="M7 19.5c2.6 1.9 5 4.6 7 8 3.8-7.6 9-14 15.5-18.8"/></svg></span><img src="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/fotos/compactadora.webp" width="558" height="560" alt="" loading="lazy" decoding="async"><span class="oh-renglon__txt"><b>Compactadora de rodillo</b><span>Rodillo liso</span></span></label>
+</div>
+</div>
+<div class="oh-modo" role="radiogroup" aria-labelledby="oh-g-modo">
+<span class="oh-etq" id="oh-g-modo">Quiero</span>
+<div class="oh-circulos">
+<label class="oh-opcion"><input type="radio" name="oh-modo-a" value="renta" data-modo><span>Rentar</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+<label class="oh-opcion"><input type="radio" name="oh-modo-a" value="compra" data-modo><span>Comprar</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+</div>
+</div>
+</div>
+<div class="oh-portada__acciones">
+<a class="oh-boton oh-boton--rojo" href="#oh-orden">Seguir llenando mi orden <svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5"/></svg></a>
+<a class="oh-enlace" href="#oh-maquinas">Ver las máquinas</a>
+</div>
+</div>
+</div>
+</section>
+<section class="oh-hoja oh-perfo oh-maquinas" id="oh-maquinas" aria-labelledby="oh-maquinas-t">
+<div class="oh-marco">
+<div class="oh-maquinas__cab">
+<h2 class="oh-imperativo" id="oh-maquinas-t">Conoce cada máquina</h2>
+<p class="oh-intro">Fotos reales del equipo de Óscar. Las tres se rentan o se venden; lo que no se ve en la foto, Óscar te lo confirma al cotizar.</p>
+</div>
+<div class="oh-tarjetero" data-tarjetero>
+<div class="oh-pestanas" role="tablist" aria-label="Máquinas" data-pestanas></div>
+<div class="oh-fichas" data-fichas></div>
+<p class="oh-deslice" aria-hidden="true"><svg class="oh-icono" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5"/></svg>Desliza para ver las otras fichas</p>
+</div>
+</div>
+</section>
+<section class="oh-hoja oh-perfo oh-guia" id="oh-guia" aria-labelledby="oh-guia-t">
+<div class="oh-marco oh-guia__rejilla">
+<div>
+<h2 class="oh-imperativo" id="oh-guia-t">Marca tu trabajo</h2>
+<p class="oh-intro">¿No sabes qué máquina pedir? Marca lo que vas a hacer en la obra y te decimos cuál te sirve.</p>
+<div class="oh-trabajos" role="group" aria-label="Trabajos en tu obra" data-trabajos></div>
+</div>
+<div class="oh-receta" aria-live="polite">
+<div class="oh-receta__cab"><span class="oh-etq">Te sirve</span><span class="oh-guia-txt" data-receta-cuenta>sin marcar</span></div>
+<div data-receta><p class="oh-receta__vacio oh-guia-txt">Marca un trabajo de la lista y aquí aparece la máquina que te sirve.</p></div>
+<p class="oh-receta__nota">Si tu trabajo no está en la lista, escríbelo en las notas de tu orden y Óscar te orienta.</p>
+</div>
+</div>
+</section>
+<section class="oh-hoja oh-perfo oh-orden" id="oh-orden" aria-labelledby="oh-orden-t">
+<div class="oh-marco oh-orden__rejilla">
+<div class="oh-orden__pila">
+<form class="oh-orden__hoja" data-orden novalidate>
+<div class="oh-orden__cab">
+<h2 class="oh-imperativo" id="oh-orden-t">Arma tu orden</h2>
+<div>
+<p class="oh-folio">Orden Nº <b data-folio>0000-0000</b></p>
+<p class="oh-estado"><span class="oh-etq">Estado</span><span data-estado aria-live="polite">en blanco</span></p>
+</div>
+</div>
+<span class="oh-sello oh-sello--completa" aria-hidden="true">Completa</span>
+<div class="oh-f" role="group" aria-labelledby="oh-o-equipo" data-campo-f="equipo">
+<span class="oh-etq" id="oh-o-equipo">Equipo</span>
+<div class="oh-chips">
+<label class="oh-chip oh-marcable"><input type="checkbox" data-equipo="case"><span class="oh-casilla"><svg viewBox="0 0 36 36" aria-hidden="true"><path pathLength="1" d="M7 19.5c2.6 1.9 5 4.6 7 8 3.8-7.6 9-14 15.5-18.8"/></svg></span><span>CASE 590</span></label>
+<label class="oh-chip oh-marcable"><input type="checkbox" data-equipo="cat"><span class="oh-casilla"><svg viewBox="0 0 36 36" aria-hidden="true"><path pathLength="1" d="M7 19.5c2.6 1.9 5 4.6 7 8 3.8-7.6 9-14 15.5-18.8"/></svg></span><span>CAT 420D</span></label>
+<label class="oh-chip oh-marcable"><input type="checkbox" data-equipo="rodillo"><span class="oh-casilla"><svg viewBox="0 0 36 36" aria-hidden="true"><path pathLength="1" d="M7 19.5c2.6 1.9 5 4.6 7 8 3.8-7.6 9-14 15.5-18.8"/></svg></span><span>Compactadora</span></label>
+</div>
+<span class="oh-sello oh-falta">Falta: elige un equipo</span>
+</div>
+<div class="oh-f" role="radiogroup" aria-labelledby="oh-o-modo" data-campo-f="modo">
+<span class="oh-etq" id="oh-o-modo">Quiero</span>
+<div class="oh-circulos">
+<label class="oh-opcion"><input type="radio" name="oh-modo-b" value="renta" data-modo><span>Rentar</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+<label class="oh-opcion"><input type="radio" name="oh-modo-b" value="compra" data-modo><span>Comprar</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+</div>
+<span class="oh-sello oh-falta">Falta: renta o compra</span>
+</div>
+<div class="oh-f" data-campo-f="obra">
+<label class="oh-etq" for="oh-municipio">Obra en (municipio o alcaldía)</label>
+<input class="oh-entrada" id="oh-municipio" data-campo="municipio" list="oh-lugares" placeholder="Ej. Cuautitlán Izcalli" autocomplete="address-level2" enterkeyhint="next">
+<datalist id="oh-lugares"></datalist>
+<button type="button" class="oh-ubicar" data-ubicar><svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>Mandar la ubicación de la obra</button>
+<p data-ubic-estado aria-live="polite"></p>
+<span class="oh-sello oh-falta">Falta: dónde es la obra</span>
+</div>
+<div class="oh-f oh-f__dos oh-solo-renta" data-solo-renta>
+<div class="oh-f__campo"><label class="oh-etq" for="oh-fecha-inicio">Fecha de inicio</label><input class="oh-entrada" id="oh-fecha-inicio" type="date" required data-campo="inicio"></div>
+<div class="oh-f__campo"><span class="oh-etq" id="oh-o-dur">Duración</span>
+<div class="oh-duracion" role="group" aria-labelledby="oh-o-dur"><input class="oh-entrada" type="number" min="1" max="365" inputmode="numeric" placeholder="Ej. 2" aria-label="Cantidad" data-campo="duracion"><select class="oh-entrada" aria-label="Unidad" data-campo="unidad"><option>días</option><option selected>semanas</option><option>meses</option></select></div>
+</div>
+</div>
+<div class="oh-f oh-f__dos">
+<div class="oh-solo-renta" role="radiogroup" aria-labelledby="oh-o-oper" data-solo-renta>
+<span class="oh-etq" id="oh-o-oper">¿Necesitas operador?</span>
+<div class="oh-circulos">
+<label class="oh-opcion oh-opcion--chica"><input type="radio" name="oh-oper" value="sí" data-campo="operador"><span>Sí</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+<label class="oh-opcion oh-opcion--chica"><input type="radio" name="oh-oper" value="no" data-campo="operador"><span>No</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+<label class="oh-opcion oh-opcion--chica"><input type="radio" name="oh-oper" value="no sé" data-campo="operador"><span>No sé</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+</div>
+</div>
+<div role="radiogroup" aria-labelledby="oh-o-flete">
+<span class="oh-etq" id="oh-o-flete">¿Flete en cama baja?</span>
+<div class="oh-circulos">
+<label class="oh-opcion oh-opcion--chica"><input type="radio" name="oh-flete" value="sí" data-campo="flete"><span>Sí</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+<label class="oh-opcion oh-opcion--chica"><input type="radio" name="oh-flete" value="no, la recojo" data-campo="flete"><span>Yo la recojo</span><svg viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M16 33C14 18 44 8 70 9c27 1 44 11 42 24-2 14-31 21-60 20C25 52 6 44 8 32 9 23 21 16 40 13"/></svg></label>
+</div>
+</div>
+</div>
+<div class="oh-f oh-f--trabajo">
+<span class="oh-etq">Trabajo a realizar</span>
+<p data-trabajo-txt><span class="oh-guia-txt">Opcional: márcalo en «Marca tu trabajo».</span></p>
+</div>
+<div class="oh-f oh-f__dos">
+<div class="oh-f__campo"><label class="oh-etq" for="oh-nombre">Tu nombre</label><input class="oh-entrada" id="oh-nombre" data-campo="nombre" autocomplete="name" placeholder="Nombre y apellido" enterkeyhint="next"></div>
+<div class="oh-f__campo"><label class="oh-etq" for="oh-empresa">Empresa (opcional)</label><input class="oh-entrada" id="oh-empresa" data-campo="empresa" autocomplete="organization" placeholder="Constructora o particular" enterkeyhint="next"></div>
+</div>
+<div class="oh-f">
+<label class="oh-etq" for="oh-notas">Notas</label>
+<textarea class="oh-entrada" id="oh-notas" data-campo="notas" rows="2" placeholder="Acceso a la obra, horario, lo que quieras aclarar"></textarea>
+</div>
+<div class="oh-orden__pie">
+<a class="oh-boton oh-boton--rojo" data-enviar href="https://wa.me/525570087896" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>Enviar orden a Óscar por WhatsApp</a>
+<p>Se abre WhatsApp con tu orden ya escrita; solo presiona enviar. Óscar te responde con disponibilidad y precio.</p>
+</div>
+<span class="oh-sello oh-sello--enviada" aria-hidden="true">Enviada</span>
+</form>
+<div class="oh-talon" data-talon hidden tabindex="-1">
+<span class="oh-sello">Enviada</span>
+<h3>Orden enviada</h3>
+<p class="oh-talon__datos">Orden Nº <b data-talon-folio></b> · <span data-talon-hora></span></p>
+<p class="oh-talon__txt">Si WhatsApp no se abrió, vuelve a abrirlo con el botón. Tu copia rosa se queda en esta página.</p>
+<div class="oh-talon__acciones">
+<a class="oh-boton oh-boton--tinta" data-reenviar href="https://wa.me/525570087896" target="_blank" rel="noopener">Abrir WhatsApp otra vez</a>
+<button type="button" class="oh-boton" data-otra>Llenar otra orden</button>
+</div>
+</div>
+</div>
+<aside class="oh-copia" aria-labelledby="oh-copia-t" data-copia>
+<div class="oh-copia__cab"><span class="oh-etq" id="oh-copia-t">Copia · así le llega a Óscar</span><span class="oh-guia-txt">por WhatsApp</span></div>
+<span class="oh-sello" aria-hidden="true">Enviada</span>
+<pre data-mensaje></pre>
+<p class="oh-copia__nota">Lo que escribes en la orden pasa a esta copia. Nada se envía hasta que presionas enviar en WhatsApp.</p>
+</aside>
+</div>
+</section>
+<section class="oh-hoja oh-perfo oh-bitacora" id="oh-preguntas" aria-label="Cómo trabaja Óscar y preguntas">
+<div class="oh-marco oh-bitacora__rejilla">
+<div>
+<h2 class="oh-imperativo">Así trabaja Óscar</h2>
+<ol class="oh-pasos">
+<li><span class="oh-pasos__n">1</span><div><b>Mandas tu orden</b><p>Por WhatsApp, con el equipo, dónde es la obra y para cuándo.</p></div></li>
+<li><span class="oh-pasos__n">2</span><div><b>Óscar te confirma</b><p>Disponibilidad y precio de la renta o de la venta.</p></div></li>
+<li><span class="oh-pasos__n">3</span><div><b>Acuerdan la entrega</b><p>Fecha, flete en cama baja y operador, si los pediste.</p></div></li>
+<li><span class="oh-pasos__n">4</span><div><b>La máquina trabaja en tu obra</b><p>Y si la compraste, ya es tuya.</p></div></li>
+</ol>
+</div>
+<div>
+<h2 class="oh-imperativo">Pregunta sin pena</h2>
+<div class="oh-preguntas">
+<details><summary>¿Rentan por día, semana o mes?<svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Pon en tu orden cuánto tiempo la necesitas y Óscar te responde con el precio para ese plazo.</p></details>
+<details><summary>¿La renta incluye operador?<svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Márcalo en tu orden si lo necesitas. Óscar te confirma si está disponible y cuánto cuesta.</p></details>
+<details><summary>¿Llevan la máquina a mi obra?<svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Si necesitas flete en cama baja, márcalo en tu orden y se cotiza junto con la renta o la venta.</p></details>
+<details><summary>¿En qué zonas trabajan?<svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>En el Estado de México y la Ciudad de México.</p></details>
+<details><summary>¿Puedo comprar la máquina?<svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sí. Las tres están en renta o venta: marca «Comprar» en tu orden y pregunta lo que quieras saber del equipo.</p></details>
+</div>
+</div>
+</div>
+</section>
+<section class="oh-carton" id="oh-contacto" aria-labelledby="oh-contacto-t">
+<div class="oh-marco">
+<h2 class="oh-imperativo" id="oh-contacto-t">Háblale a Óscar</h2>
+<a class="oh-carton__tel" href="tel:+525570087896">55 7008 7896</a>
+<p class="oh-carton__txt">Renta y venta de retroexcavadoras y compactadora en el Estado de México y la Ciudad de México.</p>
+<div class="oh-carton__acciones">
+<a class="oh-boton oh-boton--rojo" href="https://wa.me/525570087896?text=Hola%2C%20Sr.%20%C3%93scar.%20Vi%20su%20p%C3%A1gina%20de%20maquinaria%20y%20quiero%20informes." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<a class="oh-boton oh-boton--canario" href="tel:+525570087896"><svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Llamar</a>
+</div>
+<footer class="oh-pie"><span>Óscar Herrera · Renta y venta de maquinaria</span><span>Sitio de muestra hecho por <a href="https://www.vemik.com.mx/bg-impulso-digital">BG Impulso Digital</a></span></footer>
+</div>
+</section>
+</main>
+<div class="oh-dock" data-dock>
+<span class="oh-dock__info"><b>Mi orden</b><span data-dock-txt>sin equipo</span></span>
+<a class="oh-boton oh-boton--rojo" href="#oh-orden" data-dock-btn>Ver orden</a>
+</div>
+<dialog class="oh-visor" data-visor aria-labelledby="oh-visor-t">
+<div class="oh-visor__barra"><b id="oh-visor-t" data-visor-t>Foto</b><button type="button" class="oh-visor__btn" data-cerrar><svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="oh-oculto">Cerrar</span></button></div>
+<div class="oh-visor__lienzo" data-lienzo><img data-visor-img src="https://vemikventas-coder.github.io/bg-impulso-sitio/maquetas/oscar/assets/fotos/case-590@2x.webp" alt="" loading="lazy" draggable="false"></div>
+<div class="oh-visor__ctrl">
+<button type="button" class="oh-visor__btn" data-zoom="-1" aria-label="Alejar"><svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+<button type="button" class="oh-visor__btn" data-zoom="0">Ajustar</button>
+<button type="button" class="oh-visor__btn" data-zoom="1" aria-label="Acercar"><svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</div>
+</dialog>
+</div>
+<script>
+(function(){
+'use strict';
+var R=document.getElementById('oh-app');if(!R)return;
+var RAIZ=R.getAttribute('data-raiz')||'';
+var WA='525570087896';
+function $(s){return R.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(R.querySelectorAll(s))}
+var quieto=window.matchMedia('(prefers-reduced-motion: reduce)');
+var foto=function(n,x){return RAIZ+'assets/fotos/'+n+(x?'@2x':'')+'.webp'};
+var EQ={
+'case':{corto:'CASE 590',nombre:'CASE 590 Super L',tipo:'Retroexcavadora',largo:'Retroexcavadora CASE 590 Super L',foto:'case-590',w:545,h:402,pie:'CASE 590 Super L · turbo 4x4',num:'OH-01',
+para:'Excava zanjas, cepas y cimentaciones con el brazo trasero, y carga tierra o escombro con el cucharón frontal.',
+ve:'Turbo 4x4 · cucharón frontal · brazo excavador · cabina con techo'},
+'cat':{corto:'CAT 420D',nombre:'CAT 420D',tipo:'Retroexcavadora',largo:'Retroexcavadora CAT 420D',foto:'cat-420d',w:550,h:518,pie:'CAT 420D · retroexcavadora',num:'OH-02',
+para:'La otra retro del patio: excava con el brazo trasero y carga y mueve material con el cucharón frontal.',
+ve:'Cucharón frontal · brazo excavador · techo protector'},
+'rodillo':{corto:'Compactadora',nombre:'Compactadora de rodillo',tipo:'Compactación',largo:'Compactadora de rodillo',foto:'compactadora',w:558,h:560,pie:'Compactadora de rodillo liso',num:'OH-03',
+para:'Compacta terreno, terracerías y bases para dejar la superficie firme antes de construir o pavimentar.',
+ve:'Rodillo liso · llantas de tracción · techo protector'}
+};
+var ORDEN=['case','cat','rodillo'];
+var TRAB=[
+{id:'zanja',t:'Excavar zanjas o cepas',eq:['case','cat']},
+{id:'cimentacion',t:'Excavar para cimentación',eq:['case','cat']},
+{id:'cargar',t:'Cargar tierra, grava o escombro',eq:['case','cat']},
+{id:'limpiar',t:'Limpiar y despejar el terreno',eq:['case','cat']},
+{id:'compactar',t:'Compactar terreno o terracería',eq:['rodillo']},
+{id:'base',t:'Preparar base para firme o pavimento',eq:['rodillo']}
+];
+var LUGARES=['Cuautitlán Izcalli','Cuautitlán','Atizapán de Zaragoza','Tlalnepantla','Naucalpan','Nicolás Romero','Tultitlán','Coacalco','Ecatepec','Tecámac','Tultepec','Melchor Ocampo','Teoloyucan','Tepotzotlán','Huehuetoca','Zumpango','Huixquilucan','Toluca','Metepec','Lerma','Texcoco','Chalco','Ixtapaluca','Nezahualcóyotl','Chimalhuacán','La Paz','Álvaro Obregón','Azcapotzalco','Benito Juárez','Coyoacán','Cuajimalpa','Cuauhtémoc','Gustavo A. Madero','Iztacalco','Iztapalapa','Magdalena Contreras','Miguel Hidalgo','Milpa Alta','Tláhuac','Tlalpan','Venustiano Carranza','Xochimilco'];
+var MESES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+function dd(n){return (n<10?'0':'')+n}
+function nuevoFolio(){var d=new Date();return dd(d.getMonth()+1)+dd(d.getDate())+'-'+dd(d.getHours())+dd(d.getMinutes())}
+function fechaLarga(iso){if(!iso)return '';var p=iso.split('-');return parseInt(p[2],10)+' '+MESES[parseInt(p[1],10)-1]+' '+p[0]}
+var S={equipos:[],modo:'',trabajos:[],municipio:'',ubic:'',inicio:'',duracion:'',unidad:'semanas',operador:'',flete:'',nombre:'',empresa:'',notas:'',folio:nuevoFolio()};
+try{var g=JSON.parse(localStorage.getItem('oh-orden')||'null');if(g&&typeof g==='object'){for(var k in S){if(g.hasOwnProperty(k)&&k!=='folio')S[k]=g[k]}if(g.folio)S.folio=g.folio}}catch(e){}
+function guardar(){try{localStorage.setItem('oh-orden',JSON.stringify(S))}catch(e){}}
+function tiene(a,v){return a.indexOf(v)>=0}
+function alternar(a,v,si){var i=a.indexOf(v);if(si&&i<0)a.push(v);if(!si&&i>=0)a.splice(i,1)}
+(function(){
+var pest=$('[data-pestanas]'),fichas=$('[data-fichas]'),hp='',hf='';
+ORDEN.forEach(function(id,i){var e=EQ[id];
+hp+='<button type="button" class="oh-pestana" role="tab" id="oh-pest-'+id+'" aria-controls="oh-ficha-'+id+'" aria-selected="'+(i?'false':'true')+'" tabindex="'+(i?'-1':'0')+'" data-pestana="'+id+'">'+e.corto+'<\/button>';
+hf+='<article class="oh-ficha'+(i?'':' activa')+'" id="oh-ficha-'+id+'" role="tabpanel" aria-labelledby="oh-pest-'+id+'" data-ficha="'+id+'" style="--d:'+i+'">'+
+'<span class="oh-ficha__num">'+e.num+'<\/span>'+
+'<button type="button" class="oh-ficha__foto" data-visor-abrir="'+id+'" aria-label="Ver foto grande: '+e.largo+'"><img src="'+foto(e.foto)+'" srcset="'+foto(e.foto)+' '+e.w+'w, '+foto(e.foto,1)+' '+(e.w*2)+'w" sizes="(min-width:1080px) 600px, 88vw" width="'+(e.w*2)+'" height="'+(e.h*2)+'" alt="'+e.largo+'" loading="lazy" decoding="async"><span><svg class="oh-icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/><\/svg>Ampliar<\/span><\/button>'+
+'<div class="oh-ficha__datos"><span class="oh-sello" aria-hidden="true">En tu orden<\/span>'+
+'<h3>'+e.nombre+'<\/h3><p class="oh-ficha__tipo">'+e.tipo+' · renta o venta<\/p>'+
+'<p class="oh-ficha__para">'+e.para+'<\/p>'+
+'<dl class="oh-tabla"><div><dt>Se ve en la foto<\/dt><dd>'+e.ve+'<\/dd><\/div><div><dt>Disponible<\/dt><dd>Renta o venta<\/dd><\/div><div><dt>Año<\/dt><dd class="oh-vacio">Óscar te lo confirma<\/dd><\/div><div><dt>Horas de uso<\/dt><dd class="oh-vacio">Óscar te lo confirma<\/dd><\/div><\/dl>'+
+'<div class="oh-ficha__acciones"><button type="button" class="oh-boton oh-boton--tinta" data-agregar="'+id+'" aria-pressed="false">Agregar a mi orden<\/button><\/div>'+
+'<\/div><\/article>';
+});
+pest.innerHTML=hp;fichas.innerHTML=hf;
+var ht='';TRAB.forEach(function(t){ht+='<label class="oh-trabajo oh-marcable"><input type="checkbox" data-trabajo="'+t.id+'"><span class="oh-casilla"><svg viewBox="0 0 36 36" aria-hidden="true"><path pathLength="1" d="M7 19.5c2.6 1.9 5 4.6 7 8 3.8-7.6 9-14 15.5-18.8"/><\/svg><\/span><span>'+t.t+'<\/span><\/label>'});
+$('[data-trabajos]').innerHTML=ht;
+var dl=$('#oh-lugares');LUGARES.forEach(function(l){var o=document.createElement('option');o.value=l;dl.appendChild(o)});
+var hoy=new Date();var hoyIso=hoy.getFullYear()+'-'+dd(hoy.getMonth()+1)+'-'+dd(hoy.getDate());
+$('[data-hoy]').textContent=hoy.getDate()+' '+MESES[hoy.getMonth()]+' '+hoy.getFullYear();
+$("#oh-fecha-inicio").setAttribute('min',hoyIso);
+})();
+function completa(){return S.equipos.length>0&&!!S.modo&&!!(S.municipio.trim()||S.ubic)}
+function empezada(){return S.equipos.length||S.modo||S.municipio||S.ubic||S.inicio||S.duracion||S.operador||S.flete||S.nombre||S.empresa||S.notas||S.trabajos.length}
+function listaEquipos(){var n=ORDEN.filter(function(id){return tiene(S.equipos,id)}).map(function(id){return EQ[id].largo});
+return n.length<2?n.join(''):n.slice(0,-1).join(', ')+' y '+n[n.length-1]}
+function mensaje(borrador){
+var L=['Hola, Sr. Óscar. Le mando mi orden Nº '+S.folio+' desde su página:',''];
+var hueco=borrador?'________':'';
+function r(et,v,obl){if(v)L.push('• '+et+': '+v);else if(borrador&&obl)L.push('• '+et+': '+hueco)}
+r('Equipo',listaEquipos(),1);
+r('Quiero',S.modo==='renta'?'rentar':S.modo==='compra'?'comprar':'',1);
+r('Obra en',S.municipio.trim(),!S.ubic);
+if(S.ubic)L.push('• Ubicación: '+S.ubic);
+if(S.modo!=='compra'){r('Inicio',fechaLarga(S.inicio));if(S.duracion)r('Duración',S.duracion+' '+(String(S.duracion)==='1'?({'días':'día','semanas':'semana','meses':'mes'}[S.unidad]||S.unidad):S.unidad));r('Operador',S.operador)}
+r('Flete en cama baja',S.flete);
+var tr=TRAB.filter(function(t){return tiene(S.trabajos,t.id)}).map(function(t){return t.t.toLowerCase()});
+r('Trabajo',tr.join('; '));
+var quien=[S.nombre.trim(),S.empresa.trim()].filter(Boolean).join(' · ');r('Nombre',quien);
+r('Notas',S.notas.trim());
+L.push('','¿Me confirma disponibilidad y precio? Gracias.');
+return L.join('\n');
+}
+function enlaceWA(){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(mensaje(false))}
+var fotoActual='case';
+function mostrarFoto(id,anim){
+if(!EQ[id]||id===fotoActual)return;fotoActual=id;var e=EQ[id];
+var img=$('[data-foto-portada]'),marco=$('[data-foto-marco]');
+img.src=foto(e.foto);img.srcset=foto(e.foto)+' '+e.w+'w, '+foto(e.foto,1)+' '+(e.w*2)+'w';img.alt=e.largo+' de Óscar Herrera';
+$('[data-foto-pie]').textContent=e.pie;
+if(anim!==false&&!quieto.matches){marco.classList.remove('cambia');void marco.offsetWidth;marco.classList.add('cambia')}
+}
+function sellar(el){if(!el||quieto.matches)return;el.classList.remove('se-sella');void el.offsetWidth;el.classList.add('se-sella')}
+var antesCompleta=false,enviada=false;
+function reabrir(){if(!enviada)return;enviada=false;var h=$('[data-orden]');h.hidden=false;h.classList.remove('arrancada','enviada');$('[data-talon]').hidden=true;$('[data-copia]').classList.remove('enviada')}
+function pintar(){
+$$('[data-equipo]').forEach(function(i){i.checked=tiene(S.equipos,i.getAttribute('data-equipo'))});
+$$('[data-modo]').forEach(function(i){i.checked=S.modo===i.value});
+$$('[data-trabajo]').forEach(function(i){i.checked=tiene(S.trabajos,i.getAttribute('data-trabajo'))});
+$$('[data-campo]').forEach(function(i){var k=i.getAttribute('data-campo');if(i.type==='radio'){i.checked=S[k]===i.value}else if(document.activeElement!==i&&i.value!==String(S[k]||'')){i.value=S[k]||''}});
+$$('[data-agregar]').forEach(function(b){var id=b.getAttribute('data-agregar'),si=tiene(S.equipos,id);b.setAttribute('aria-pressed',si?'true':'false');b.textContent=si?'Quitar de mi orden':'Agregar a mi orden'});
+$$('[data-ficha]').forEach(function(f){f.classList.toggle('en-orden',tiene(S.equipos,f.getAttribute('data-ficha')))});
+$$('[data-solo-renta]').forEach(function(el){el.hidden=S.modo==='compra'});
+var n=S.equipos.length;$('[data-cuenta]').textContent=n;
+var tr=TRAB.filter(function(t){return tiene(S.trabajos,t.id)}).map(function(t){return t.t});
+$('[data-trabajo-txt]').innerHTML=tr.length?'<span class="oh-tinta">'+tr.join('; ')+'<\/span>':'<span class="oh-guia-txt">Opcional: márcalo en «Marca tu trabajo».<\/span>';
+pintarReceta();
+var hoja=$('[data-orden]'),ok=completa(),est=$('[data-estado]');
+est.textContent=ok?'completa':empezada()?'llenándose':'en blanco';est.classList.toggle('va',!!empezada());
+hoja.classList.toggle('completa',ok);
+if(ok&&!antesCompleta)sellar($('.oh-sello--completa'));antesCompleta=ok;
+if(ok)$$('.oh-f.tiene-falta').forEach(function(f){f.classList.remove('tiene-falta')});
+else{ if(S.equipos.length)quitarFalta('equipo'); if(S.modo)quitarFalta('modo'); if(S.municipio.trim()||S.ubic)quitarFalta('obra'); }
+$('[data-mensaje]').textContent=mensaje(true);
+var href=enlaceWA();$('[data-enviar]').href=href;$('[data-reenviar]').href=href;
+$('[data-dock-txt]').textContent=enviada?'orden enviada':n?(n+(n>1?' equipos':' equipo')+' · '+(ok?'lista para enviar':'llenándose')):'sin equipo';
+var db=$('[data-dock-btn]');db.textContent=enviada?'Ver':ok?'Enviar':'Ver orden';
+guardar();
+}
+function quitarFalta(k){var f=$('[data-campo-f="'+k+'"]');if(f)f.classList.remove('tiene-falta')}
+function pintarReceta(){
+var caja=$('[data-receta]'),cuenta=$('[data-receta-cuenta]'),ids=[];
+TRAB.forEach(function(t){if(tiene(S.trabajos,t.id))t.eq.forEach(function(e){if(ids.indexOf(e)<0)ids.push(e)})});
+ids=ORDEN.filter(function(id){return ids.indexOf(id)>=0});
+var clave=ids.join(',')+'|'+S.equipos.join(',');
+if(caja.getAttribute('data-clave')===clave)return;
+var nuevos=ids.filter(function(id){return (caja.getAttribute('data-ids')||'').split(',').indexOf(id)<0});
+caja.setAttribute('data-clave',clave);caja.setAttribute('data-ids',ids.join(','));
+cuenta.textContent=S.trabajos.length?(S.trabajos.length+(S.trabajos.length>1?' trabajos marcados':' trabajo marcado')):'sin marcar';
+if(!ids.length){caja.innerHTML='<p class="oh-receta__vacio oh-guia-txt">Marca un trabajo de la lista y aquí aparece la máquina que te sirve.<\/p>';return}
+caja.innerHTML=ids.map(function(id){var e=EQ[id],si=tiene(S.equipos,id);
+var por=TRAB.filter(function(t){return tiene(S.trabajos,t.id)&&tiene(t.eq,id)}).map(function(t){return t.t.toLowerCase()}).join('; ');
+return '<div class="oh-receta__fila" data-fila="'+id+'"><img src="'+foto(e.foto)+'" alt="" width="'+e.w+'" height="'+e.h+'" loading="lazy"><div><b>'+e.nombre+'<\/b><p>Para '+por+'.<\/p><\/div>'+
+'<button type="button" class="oh-boton '+(si?'':'oh-boton--tinta')+'" data-agregar="'+id+'" aria-pressed="'+si+'">'+(si?'Quitar de mi orden':'Agregar a mi orden')+'<\/button><span class="oh-sello" aria-hidden="true">Te sirve<\/span><\/div>'}).join('');
+nuevos.forEach(function(id){var f=caja.querySelector('[data-fila="'+id+'"] .oh-sello');sellar(f)});
+}
+var ancho=window.matchMedia('(min-width:1080px)');
+var fichaActiva='case';
+function activarFicha(id,desdeScroll){
+if(!EQ[id])return;var i0=ORDEN.indexOf(id),cambio=id!==fichaActiva;fichaActiva=id;
+$$('[data-pestana]').forEach(function(b){var si=b.getAttribute('data-pestana')===id;b.setAttribute('aria-selected',si?'true':'false');b.tabIndex=si?0:-1});
+$$('[data-ficha]').forEach(function(f){var j=ORDEN.indexOf(f.getAttribute('data-ficha')),d=(j-i0+ORDEN.length)%ORDEN.length;f.style.setProperty('--d',d);f.classList.toggle('activa',d===0);
+if(d===0&&cambio&&ancho.matches&&!quieto.matches){f.classList.remove('llega');void f.offsetWidth;f.classList.add('llega')}});
+if(!ancho.matches&&!desdeScroll){var c=$('[data-fichas]'),f=$('#oh-ficha-'+id);if(c&&f)c.scrollTo({left:f.offsetLeft-c.offsetLeft-parseFloat(getComputedStyle(c).paddingLeft||0),behavior:quieto.matches?'auto':'smooth'})}
+}
+(function(){
+var c=$('[data-fichas]');if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){if(ancho.matches)return;es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>.6)activarFicha(e.target.getAttribute('data-ficha'),true)})},{root:c,threshold:[.6]});
+$$('[data-ficha]').forEach(function(f){io.observe(f)});
+})();
+$('[data-pestanas]').addEventListener('keydown',function(e){var k=e.key;if(k!=='ArrowRight'&&k!=='ArrowLeft'&&k!=='Home'&&k!=='End')return;e.preventDefault();
+var i=ORDEN.indexOf(fichaActiva);i=k==='Home'?0:k==='End'?ORDEN.length-1:(i+(k==='ArrowRight'?1:-1)+ORDEN.length)%ORDEN.length;activarFicha(ORDEN[i]);$('#oh-pest-'+ORDEN[i]).focus()});
+var visor=$('[data-visor]'),lienzo=$('[data-lienzo]'),vimg=$('[data-visor-img]'),Z={z:1,x:0,y:0},arr=null,ultimoFoco=null;
+function aplicar(){var w0=vimg.offsetWidth,h0=vimg.offsetHeight;
+if(Z.z<=1){Z.z=1;Z.x=0;Z.y=0}else{Z.x=Math.min(0,Math.max(Z.x,w0*(1-Z.z)));Z.y=Math.min(0,Math.max(Z.y,h0*(1-Z.z)))}
+vimg.style.transform='translate('+Z.x+'px,'+Z.y+'px) scale('+Z.z+')';lienzo.classList.toggle('zoom',Z.z>1)}
+function zoomEn(nz,cx,cy){nz=Math.max(1,Math.min(3.2,nz));var r=vimg.getBoundingClientRect();
+if(cx==null){cx=r.left+r.width/2;cy=r.top+r.height/2}
+var px=(cx-r.left)/Z.z,py=(cy-r.top)/Z.z;Z.x+=px*(Z.z-nz);Z.y+=py*(Z.z-nz);Z.z=nz;aplicar()}
+function abrirVisor(id){var e=EQ[id];if(!e||!visor)return;ultimoFoco=document.activeElement;Z={z:1,x:0,y:0};vimg.style.transform='';
+vimg.src=foto(e.foto,1);vimg.alt=e.largo+', foto ampliada';$('[data-visor-t]').textContent=e.nombre;
+if(typeof visor.showModal==='function')visor.showModal();else visor.setAttribute('open','')}
+function cerrarVisor(){if(visor.open){if(typeof visor.close==='function')visor.close();else visor.removeAttribute('open')}}
+visor.addEventListener('close',function(){if(ultimoFoco&&ultimoFoco.focus)ultimoFoco.focus()});
+var toque={},pinch=null,movio=false;
+lienzo.addEventListener('pointerdown',function(e){toque[e.pointerId]={x:e.clientX,y:e.clientY};lienzo.setPointerCapture(e.pointerId);movio=false;
+var ids=Object.keys(toque);if(ids.length===2){var a=toque[ids[0]],b=toque[ids[1]];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),z:Z.z}}});
+lienzo.addEventListener('pointermove',function(e){var p=toque[e.pointerId];if(!p)return;var dx=e.clientX-p.x,dy=e.clientY-p.y;
+if(Math.abs(dx)+Math.abs(dy)>3)movio=true;
+var ids=Object.keys(toque);
+if(ids.length===2&&pinch){toque[e.pointerId]={x:e.clientX,y:e.clientY};var a=toque[ids[0]],b=toque[ids[1]];zoomEn(pinch.z*Math.hypot(a.x-b.x,a.y-b.y)/pinch.d,(a.x+b.x)/2,(a.y+b.y)/2);return}
+if(Z.z>1){Z.x+=dx;Z.y+=dy;aplicar()}toque[e.pointerId]={x:e.clientX,y:e.clientY}});
+function soltar(e){delete toque[e.pointerId];if(Object.keys(toque).length<2)pinch=null}
+lienzo.addEventListener('pointerup',function(e){var era=Object.keys(toque).length;soltar(e);if(!movio&&era===1)zoomEn(Z.z>1?1:2.2,e.clientX,e.clientY)});
+lienzo.addEventListener('pointercancel',soltar);
+lienzo.addEventListener('wheel',function(e){e.preventDefault();zoomEn(Z.z*(e.deltaY<0?1.15:1/1.15),e.clientX,e.clientY)},{passive:false});
+visor.addEventListener('click',function(e){var b=e.target.closest('[data-zoom]');if(b){var v=+b.getAttribute('data-zoom');zoomEn(v===0?1:Z.z*(v>0?1.4:1/1.4))}if(e.target.closest('[data-cerrar]'))cerrarVisor()});
+$('[data-ubicar]').addEventListener('click',function(){var b=this,msg=$('[data-ubic-estado]');msg.classList.remove('mal');
+if(!navigator.geolocation){msg.textContent='Tu teléfono no comparte la ubicación desde aquí; escribe el municipio.';msg.classList.add('mal');return}
+b.setAttribute('aria-busy','true');msg.textContent='Buscando tu ubicación…';
+navigator.geolocation.getCurrentPosition(function(p){b.removeAttribute('aria-busy');
+S.ubic='https://maps.google.com/?q='+p.coords.latitude.toFixed(5)+','+p.coords.longitude.toFixed(5);msg.textContent='Ubicación lista: va en tu orden.';pintar()},
+function(){b.removeAttribute('aria-busy');msg.textContent='No pudimos leer la ubicación. Revisa el permiso del navegador o escribe el municipio.';msg.classList.add('mal')},
+{enableHighAccuracy:true,timeout:15000,maximumAge:60000})});
+R.addEventListener('change',function(e){var t=e.target;if(t.matches('[data-equipo],[data-modo],[data-trabajo]'))reabrir();
+if(t.hasAttribute('data-equipo')){var id=t.getAttribute('data-equipo');alternar(S.equipos,id,t.checked);if(t.checked)mostrarFoto(id)}
+else if(t.hasAttribute('data-modo')){S.modo=t.value}
+else if(t.hasAttribute('data-trabajo')){alternar(S.trabajos,t.getAttribute('data-trabajo'),t.checked)}
+else if(t.hasAttribute('data-campo')){S[t.getAttribute('data-campo')]=t.value}
+else return;pintar()});
+R.addEventListener('input',function(e){var t=e.target;if(t.hasAttribute('data-campo')&&t.type!=='radio'){S[t.getAttribute('data-campo')]=t.value;pintar()}});
+$$('[data-vista]').forEach(function(l){l.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')mostrarFoto(l.getAttribute('data-vista'))})});
+$('[data-orden]').addEventListener('submit',function(e){e.preventDefault()});
+R.addEventListener('click',function(e){
+var t=e.target.closest('[data-agregar]');
+if(t){reabrir();var id=t.getAttribute('data-agregar'),si=!tiene(S.equipos,id);alternar(S.equipos,id,si);if(si)mostrarFoto(id,false);pintar();
+if(si){var f=$('#oh-ficha-'+id+' .oh-ficha__datos .oh-sello');sellar(f)}return}
+t=e.target.closest('[data-pestana]');if(t){activarFicha(t.getAttribute('data-pestana'));return}
+t=e.target.closest('[data-visor-abrir]');if(t){abrirVisor(t.getAttribute('data-visor-abrir'));return}
+t=e.target.closest('[data-enviar]');if(t){enviar(e);return}
+t=e.target.closest('[data-otra]');if(t){otraOrden();return}
+t=e.target.closest('[data-dock-btn]');if(t&&completa()&&!enviada){e.preventDefault();irA('oh-orden',function(){var b=$('[data-enviar]');if(b)b.focus({preventScroll:true})});return}
+var a=e.target.closest('a[href^="#"]');
+if(a){var id=a.getAttribute('href').slice(1);e.preventDefault();irA(id)}
+});
+function irA(id,luego){var el=id?document.getElementById(id):null;if(!el||!R.contains(el))el=R;
+el.scrollIntoView({behavior:quieto.matches?'auto':'smooth',block:'start'});if(luego)setTimeout(luego,quieto.matches?0:500)}
+function enviar(e){
+if(!completa()){e.preventDefault();var faltan=[];
+if(!S.equipos.length)faltan.push('equipo');if(!S.modo)faltan.push('modo');if(!(S.municipio.trim()||S.ubic))faltan.push('obra');
+faltan.forEach(function(k){var f=$('[data-campo-f="'+k+'"]');f.classList.remove('tiene-falta');void f.offsetWidth;f.classList.add('tiene-falta')});
+var p=$('[data-campo-f="'+faltan[0]+'"]');p.scrollIntoView({behavior:quieto.matches?'auto':'smooth',block:'center'});
+var foco=p.querySelector('input');if(foco)setTimeout(function(){foco.focus({preventScroll:true})},quieto.matches?0:400);return}
+$('[data-enviar]').href=enlaceWA();
+var hoja=$('[data-orden]'),talon=$('[data-talon]'),ahora=new Date();
+$('[data-talon-folio]').textContent=S.folio;$('[data-talon-hora]').textContent='enviada el '+ahora.getDate()+' '+MESES[ahora.getMonth()]+' a las '+dd(ahora.getHours())+':'+dd(ahora.getMinutes());
+$('[data-copia]').classList.add('enviada');enviada=true;pintar();
+hoja.classList.add('enviada');
+var fin=function(){if(!enviada)return;talon.hidden=false;var a=talon.getBoundingClientRect().top;hoja.hidden=true;hoja.classList.remove('arrancada','enviada');var b=talon.getBoundingClientRect().top;if(Math.abs(b-a)>1)window.scrollBy({top:b-a,left:0,behavior:'instant'});var y=talon.getBoundingClientRect().top;if(y<60||y>innerHeight-120)talon.scrollIntoView({behavior:'instant',block:'start'});talon.focus({preventScroll:true})};
+if(quieto.matches){setTimeout(fin,300);return}
+setTimeout(function(){if(!enviada)return;talon.hidden=false;hoja.classList.add('arrancada')},700);
+setTimeout(fin,1650);
+}
+function otraOrden(){enviada=false;
+var previo=S.folio,nf=nuevoFolio();if(nf===previo.slice(0,9))nf=previo.slice(0,9)+'-'+((+(previo.split('-')[2]||1))+1);
+S={equipos:[],modo:'',trabajos:[],municipio:'',ubic:'',inicio:'',duracion:'',unidad:'semanas',operador:'',flete:'',nombre:S.nombre,empresa:S.empresa,notas:'',folio:nf};
+$$('[data-folio]').forEach(function(b){b.textContent=S.folio});
+$('[data-ubic-estado]').textContent='';$('[data-copia]').classList.remove('enviada');
+var hoja=$('[data-orden]');$('[data-talon]').hidden=true;hoja.hidden=false;hoja.classList.remove('nueva');void hoja.offsetWidth;if(!quieto.matches)hoja.classList.add('nueva');
+antesCompleta=false;pintar();hoja.querySelector('input').focus({preventScroll:true});
+}
+(function(){var dock=$('[data-dock]');if(!('IntersectionObserver' in window)){dock.classList.add('ver');return}
+var vis={};var io=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.id]=e.isIntersecting});
+dock.classList.toggle('ver',!vis['oh-inicio']&&!vis['oh-orden']&&!vis['oh-contacto'])},{threshold:0,rootMargin:'-20% 0px -20% 0px'});
+['oh-inicio','oh-orden','oh-contacto'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+})();
+$$('[data-folio]').forEach(function(b){b.textContent=S.folio});
+if(S.equipos.length)mostrarFoto(ORDEN.filter(function(id){return tiene(S.equipos,id)})[0],false);
+antesCompleta=completa();
+pintar();
+activarFicha('case',true);
+})();
+</script>
