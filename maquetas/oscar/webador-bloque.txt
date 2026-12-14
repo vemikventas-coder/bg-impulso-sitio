@@ -486,7 +486,7 @@ transform:translate(calc(var(--d,0) * 14px),calc(var(--d,0) * 14px));z-index:cal
 </form>
 <div class="oh-talon" data-talon hidden tabindex="-1">
 <span class="oh-sello">Enviada</span>
-<h3>Orden enviada</h3>
+<h3>Orden<br>enviada</h3>
 <p class="oh-talon__datos">Orden Nº <b data-talon-folio></b> · <span data-talon-hora></span></p>
 <p class="oh-talon__txt">Si WhatsApp no se abrió, vuelve a abrirlo con el botón. Tu copia rosa se queda en esta página.</p>
 <div class="oh-talon__acciones">
