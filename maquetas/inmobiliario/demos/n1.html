@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Nogal Bienes Raíces · muestra BG Despega</title>
+<link rel="stylesheet" href="nogal.css">
+<style>
+.srv{display:grid;grid-template-columns:1fr 1.3fr;gap:10px 40px;align-items:baseline;padding:26px 0;border-top:1.5px solid var(--h2)}
+.srv:last-child{border-bottom:1.5px solid var(--h2)} .srv p{font-size:18px;color:var(--m)}
+.qs{display:grid;grid-template-columns:.8fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.qs img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#cfd3c8}
+.ct{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.ct dl{display:grid;gap:14px} .ct dt{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--o)} .ct dd{font:400 26px/1.15 'Instrument Serif',serif;margin:2px 0 0}
+@media(max-width:720px){.srv,.qs,.ct{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="bar tr"><a class="logo" href="#">Nogal<small>Bienes Raíces</small></a></header>
+<section class="hero"><img id="h" alt="Casa moderna iluminada al atardecer"><div class="w">
+  <h1>Tu próxima casa, al norte de la ciudad</h1>
+  <p>Venta y renta de casas y departamentos en Atizapán, Naucalpan y Cuautitlán Izcalli.</p>
+  <div class="acc"><button class="btn wa" data-wa="Hola, vi su página y busco una propiedad. ¿Me pueden ayudar?" id="w1">Escríbenos por WhatsApp</button></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <h2 class="rv" style="margin-bottom:34px">En qué te ayudamos</h2>
+  <div class="srv rv"><h3>Venta</h3><p>Te acompañamos desde el avalúo hasta la firma con el notario.</p></div>
+  <div class="srv rv"><h3>Renta</h3><p>Encontramos inquilino, revisamos su historial y preparamos el contrato.</p></div>
+  <div class="srv rv"><h3>Avalúo</h3><p>Un precio de salida realista, comparado con lo que sí se vendió en tu zona.</p></div>
+</div></section>
+
+<section class="sec cla"><div class="w qs">
+  <img class="rv" id="q" alt="Asesora inmobiliaria con las llaves de una casa" loading="lazy">
+  <div class="rv" style="--i:1"><h2>Quince años en la zona</h2><p class="sub" style="margin-top:18px">Somos un equipo de tres asesores que vive y trabaja aquí. Conocemos cada fraccionamiento, sus cuotas y sus tiempos de traslado, y te lo decimos como es.</p></div>
+</div></section>
+
+<section class="sec osc"><div class="w ct">
+  <div class="rv"><h2>Hablemos de tu casa</h2><p class="sub" style="margin:16px 0 26px">Respondemos el mismo día, de lunes a sábado.</p><button class="btn wa" data-wa="Hola, quiero vender mi casa. ¿Cuánto vale?" id="w2">Pedir un avalúo</button></div>
+  <dl class="rv" style="--i:1"><div><dt>Teléfono</dt><dd>55 0000 0000</dd></div><div><dt>Horario</dt><dd>Lunes a sábado, 9 a 19 h</dd></div><div><dt>Zona</dt><dd>Atizapán, Naucalpan e Izcalli</dd></div></dl>
+</div></section>
+<script src="nogal.js"></script>
+<script>
+document.getElementById('h').src=U('e12',2000,1300);document.getElementById('q').src=U('g45',900,1125);
+['w1','w2'].forEach(i=>document.getElementById(i).insertAdjacentHTML('afterbegin',IC.wa));N.init();
+</script>
+</body></html>

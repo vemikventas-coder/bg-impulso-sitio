@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Nogal Bienes Raíces · muestra BG Consolida</title>
+<link rel="stylesheet" href="nogal.css">
+<style>
+.hero{min-height:calc(100svh - 64px)}
+[data-p][hidden]{display:none}
+.cab{background:var(--v);color:var(--h);padding:clamp(48px,7vw,96px) 0 clamp(36px,5vw,64px)}
+.enc{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.sv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;margin-bottom:clamp(40px,6vw,84px)}
+.sv:nth-child(even) img{order:2} .sv img{border-radius:16px;aspect-ratio:3/2;object-fit:cover;width:100%;background:#cfd3c8}
+.sv ul{margin:16px 0 0;padding:0;list-style:none} .sv li{padding:10px 0;border-bottom:1.5px solid var(--h2);font-weight:600}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px} .num b{display:block;font:400 clamp(44px,6vw,84px)/1 'Instrument Serif',serif;color:var(--o)} .num span{font-weight:700;font-size:14px}
+.eq{display:grid;grid-template-columns:repeat(3,1fr);gap:22px} .eq img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#cfd3c8;margin-bottom:12px} .eq b{display:block;font-size:18px} .eq span{color:var(--m);font-size:14.5px}
+.cto{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,6vw,80px)}
+form{display:grid;gap:12px} label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input[type=text],input[type=tel],select,textarea{width:100%;padding:14px 16px;border:1.5px solid #cfcbbd;border-radius:12px;background:#fff;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2.5px solid var(--o);border-color:transparent}
+.dir div{padding:16px 0;border-bottom:1.5px solid var(--h2)} .dir span{display:block;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#8a6f2f} .dir b{font:400 25px/1.2 'Instrument Serif',serif}
+.band{background:var(--o);color:#17140c;padding:clamp(40px,6vw,76px) 0} .band .w{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+@media(max-width:760px){.hero{min-height:calc(100svh - 122px)}.sv,.cto{grid-template-columns:1fr}.sv:nth-child(even) img{order:0}.eq{grid-template-columns:1fr 1fr}.num b{font-size:40px}}
+</style></head>
+<body class="pie">
+<header class="bar"><a class="logo" href="#" data-go="inicio">Nogal<small>Bienes Raíces</small></a>
+  <nav class="pl"><button class="ln on" data-go="inicio">Inicio</button><button class="ln" data-go="propiedades">Propiedades</button><button class="ln" data-go="servicios">Servicios</button><button class="ln" data-go="nosotros">Nosotros</button><button class="ln" data-go="contacto">Contacto</button></nav></header>
+<main>
+<div data-p="inicio">
+  <section class="hero"><img id="h" alt="Casa contemporánea iluminada al caer la tarde"><div class="w"><h1>Compra, vende o renta con quien conoce la zona</h1><p>Casas y departamentos en el norte del Valle de México y en la Ciudad de México, desde 2011.</p><div class="acc"><button class="btn" data-go="propiedades">Ver propiedades</button><button class="btn gh" data-go="contacto">Quiero vender</button></div></div></section>
+  <section class="sec"><div class="w"><div class="enc rv"><h2>Propiedades destacadas</h2><button class="btn os ch" data-go="propiedades">Ver todas</button></div><div class="grid" id="g3"></div></div></section>
+  <section class="band"><div class="w rv"><h2>¿Cuánto vale tu casa hoy?</h2><button class="btn os" data-go="contacto">Pedir un avalúo</button></div></section>
+</div>
+<div data-p="propiedades" hidden>
+  <section class="cab"><div class="w"><h1>Propiedades</h1><p class="sub" style="margin-top:14px;color:#c9d3cc">Una selección de lo que tenemos hoy. Toca una para ver su ficha.</p></div></section>
+  <section class="sec"><div class="w"><div class="grid" id="g6"></div></div></section>
+</div>
+<div data-p="servicios" hidden>
+  <section class="cab"><div class="w"><h1>Servicios</h1><p class="sub" style="margin-top:14px;color:#c9d3cc">Cuatro maneras de trabajar contigo.</p></div></section>
+  <section class="sec"><div class="w" id="sv"></div></section>
+</div>
+<div data-p="nosotros" hidden>
+  <section class="cab"><div class="w"><h1>Nosotros</h1><p class="sub" style="margin-top:14px;color:#c9d3cc">Un equipo pequeño, que contesta el teléfono.</p></div></section>
+  <section class="sec"><div class="w"><h2 style="max-width:18ch">Vivimos donde vendemos</h2><p class="sub" style="margin-top:18px">Nogal nació en Atizapán en 2011. Conocemos cada fraccionamiento por dentro: sus cuotas, sus reglas y cuánto se tarda uno en salir a Periférico a las siete de la mañana.</p>
+    <div class="num"><div><b>15</b><span>años en la zona</span></div><div><b>3</b><span>asesores certificados</span></div><div><b>2</b><span>oficinas</span></div></div></div></section>
+  <section class="sec cla"><div class="w"><h2 style="margin-bottom:30px">El equipo</h2><div class="eq" id="eq"></div></div></section>
+</div>
+<div data-p="contacto" hidden>
+  <section class="cab"><div class="w"><h1>Contacto</h1><p class="sub" style="margin-top:14px;color:#c9d3cc">Cuéntanos qué buscas y te respondemos el mismo día.</p></div></section>
+  <section class="sec"><div class="w cto">
+    <form id="fm"><label>Nombre<input type="text" name="n" required autocomplete="name"></label><label>Teléfono<input type="tel" name="t" required autocomplete="tel"></label><label>Me interesa<select name="i"><option>Comprar</option><option>Vender</option><option>Rentar</option><option>Un avalúo</option></select></label><label>Mensaje<textarea name="m" rows="3"></textarea></label><button class="btn wa" id="en">Enviar por WhatsApp</button></form>
+    <div class="dir"><div><span>Oficina Atizapán</span><b>Dirección de muestra 120, Zona Esmeralda</b></div><div><span>Oficina CDMX</span><b>Dirección de muestra 45, Polanco</b></div><div><span>Horario</span><b>Lunes a sábado, 9 a 19 h</b></div><div><span>Correo</span><b>hola@tu-inmobiliaria.mx</b></div></div>
+  </div></section>
+</div>
+</main>
+<footer class="pie2"><div class="w"><div><a class="logo" href="#" data-go="inicio">Nogal<small>Bienes Raíces</small></a><p style="margin-top:14px">Venta, renta y avalúo de casas y departamentos.</p></div><p>Aviso de privacidad · Términos</p></div></footer>
+<script src="nogal.js"></script>
+<script>
+const q=s=>document.querySelector(s);q('#h').src=U('e10',2000,1300);
+N.init();N.pinta(q('#g3'),[P[0],P[3],P[8]]);N.pinta(q('#g6'),[0,3,8,1,6,4].map(i=>P[i]));
+q('#sv').innerHTML=[['e9','Venta de propiedades','Fijamos el precio, tomamos las fotos, filtramos a los interesados y te acompañamos hasta la firma.',['Avalúo comercial','Fotografía profesional','Acompañamiento notarial']],['a35','Renta y administración','Encontramos al inquilino correcto y, si quieres, cobramos la renta por ti cada mes.',['Investigación del inquilino','Contrato y póliza jurídica','Cobranza mensual']],['i24','Avalúos','Un valor realista, comparado con lo que sí se vendió cerca de tu propiedad.',['Visita y medición','Comparables de la zona','Entrega en cinco días']],['k30','Asesoría de crédito','Te decimos cuánto puedes pedir y con quién te conviene antes de enamorarte de una casa.',['Bancos, Infonavit y Fovissste','Precalificación sin costo','Trámite completo']]]
+ .map(s=>`<div class="sv rv"><img loading="lazy" src="${U(s[0],1000,667)}" alt="${s[1]}"><div><h2>${s[1]}</h2><p class="sub" style="margin-top:14px">${s[2]}</p><ul>${s[3].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+q('#eq').innerHTML=AG.map(a=>`<div class="rv"><img loading="lazy" src="${U(a.f,700,875)}" alt="${a.n}"><b>${a.n}</b><span>${a.c}</span></div>`).join('');
+q('#en').insertAdjacentHTML('afterbegin',IC.wa);N.ver();
+function go(p){document.querySelectorAll('[data-p]').forEach(d=>d.hidden=d.dataset.p!==p);document.querySelectorAll('.bar .ln').forEach(b=>b.classList.toggle('on',b.dataset.go===p));scrollTo(0,0)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go)}});
+q('#fm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);N.wa(`Hola, soy ${f.get('n')}. Me interesa: ${f.get('i').toLowerCase()}.${f.get('m')?'\n'+f.get('m'):''}\nMi teléfono: ${f.get('t')}`,'El formulario arma el mensaje y lo manda al WhatsApp de la oficina.')};
+</script>
+</body></html>

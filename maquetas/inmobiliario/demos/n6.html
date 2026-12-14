@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Nogal · portal inmobiliario · muestra BG Lidera</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="nogal.css">
+<style>
+:root{--top:126px}
+.bar{gap:14px}
+.bus{flex:1;max-width:420px} .bus input,.f2 select{width:100%;padding:11px 16px;border:0;border-radius:999px;background:var(--v3);color:var(--h);font-weight:600;font-size:14.5px}
+.bus input::placeholder{color:#b8c6be}
+.seg{display:inline-flex;background:var(--v3);border-radius:999px;padding:3px} .seg button{border:0;background:none;color:var(--h);font-weight:800;font-size:13px;padding:7px 13px;border-radius:999px;cursor:pointer}
+.seg .on{background:var(--o);color:#17140c}
+.bar nav{gap:14px} .ln b{background:#d9483b;color:#fff;border-radius:999px;padding:1px 8px;font-size:12.5px}
+.f2{position:sticky;top:64px;z-index:25;background:var(--h);display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;padding:11px clamp(16px,4vw,48px);box-shadow:0 1.5px 0 var(--h2)}
+.f2 select{width:auto;background:var(--h2);color:var(--t);appearance:none;padding-right:18px;cursor:pointer}
+.f2 label{display:flex;gap:8px;align-items:center;font-weight:700;font-size:14px;cursor:pointer} .f2 input[type=checkbox]{width:18px;height:18px;accent-color:var(--v)}
+.f2 .cta{margin-left:auto;font-weight:800}
+.vm{display:none}
+.portal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+.lst{padding:20px clamp(14px,2vw,26px) 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;align-content:start}
+.lst .pr{font-size:26px}
+.mapw{position:sticky;top:var(--top);height:calc(100vh - var(--top));background:#d8dccf}
+#map{position:absolute;inset:0} .leaflet-tile-pane{filter:grayscale(.75) contrast(1.02) brightness(1.02)}
+.leaflet-container{font-family:Manrope,sans-serif;background:#d8dccf}
+.pin{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;background:var(--v);color:var(--h);font-weight:800;font-size:13px;padding:6px 10px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.28);cursor:pointer;transition:background .15s,transform .2s var(--su)}
+.pin::after{content:"";position:absolute;left:50%;bottom:-5px;width:10px;height:10px;background:inherit;transform:translateX(-50%) rotate(45deg);border-radius:2px}
+.pin.r{background:#7a5c1e} .pin.hi,.pin:hover{background:var(--o);color:#17140c;transform:translate(-50%,-100%) scale(1.14);z-index:999}
+.merc{display:grid;grid-template-columns:.9fr 1.3fr;gap:clamp(28px,6vw,80px);align-items:start}
+.brs{display:grid;gap:12px} .br{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:14px;align-items:center;font-weight:700;font-size:14.5px}
+.br i{display:block;height:26px;border-radius:6px;background:var(--v);transform-origin:left;animation:cr 1s var(--su) both} .br b{font:400 24px/1 'Instrument Serif',serif}
+@keyframes cr{from{transform:scaleX(0)}}
+.pan2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px} .tb{background:var(--v2);border-radius:16px;padding:20px}
+.tb h3{font-size:26px;margin-bottom:12px} .tb div{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:11px 0;border-top:1.5px solid var(--v3);font-size:14.5px} .tb b{font-weight:800} .tb span{color:#b8c6be} .tb em{font-style:normal;font-weight:800;color:var(--o)}
+@media(max-width:900px){:root{--top:0px}.bus{display:none}.bar .btn{display:none}.bar{gap:10px}.bar nav{gap:10px}.logo small{display:none}.ln{font-size:13.5px!important}.f2{top:58px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:10px 14px}.f2>*{flex:none}.f2 .cta{margin-left:0}
+ .vm{display:inline-flex;order:-1}.vm button{color:var(--t)}.vm{background:var(--h2)}.vm .on{background:var(--v);color:var(--h)}
+ .portal{grid-template-columns:1fr}.mapw{display:none;position:relative;height:calc(100svh - 120px)}.portal.mp .mapw{display:block}.portal.mp .lst{display:none}.merc,.pan2{grid-template-columns:1fr}.br{grid-template-columns:110px 1fr auto}}
+.nomap .portal{grid-template-columns:1fr}.nomap .mapw,.nomap .vm{display:none}
+</style></head>
+<body>
+<header class="bar"><a class="logo" href="#">Nogal<small>Portal inmobiliario</small></a>
+  <div class="bus"><input id="bq" type="search" placeholder="Busca por zona, colonia o clave" aria-label="Buscar"></div>
+  <nav><div class="seg" id="cur" role="group" aria-label="Moneda"><button class="on" data-c="MXN">MXN</button><button data-c="USD">USD</button></div>
+    <button class="ln" id="fv">Guardadas <b id="nf">0</b></button><a class="btn ch" href="#asesores">Acceso asesores</a></nav></header>
+<div class="f2">
+  <div class="chips" id="op"><button class="chip on" data-v="">Todo</button><button class="chip" data-v="Venta">Comprar</button><button class="chip" data-v="Renta">Rentar</button></div>
+  <select id="tipo" aria-label="Tipo"><option value="">Tipo</option><option>Casa</option><option>Departamento</option></select>
+  <select id="rec" aria-label="Recámaras"><option value="0">Recámaras</option><option value="2">2 o más</option><option value="3">3 o más</option><option value="4">4 o más</option></select>
+  <select id="max" aria-label="Precio máximo"><option value="0">Precio máximo</option><option value="8000000">Hasta $8 M</option><option value="15000000">Hasta $15 M</option><option value="25000000">Hasta $25 M</option></select>
+  <label><input type="checkbox" id="mov" checked>Buscar al mover el mapa</label>
+  <div class="seg vm" id="vm"><button class="on" data-m="">Lista</button><button data-m="1">Mapa</button></div>
+  <span class="cta" id="cta"></span>
+</div>
+<div class="portal" id="por"><div class="lst" id="g"></div><div class="mapw"><div id="map"></div></div></div>
+
+<section class="sec cla" id="mercado"><div class="w merc">
+  <div class="rv"><h2>Pulso del mercado</h2><p class="sub" style="margin-top:16px">Precio promedio por metro cuadrado de construcción en cada zona, calculado con las propiedades en venta del portal. Cambia con la moneda que elijas arriba.</p></div>
+  <div class="brs rv" id="brs" style="--i:1"></div>
+</div></section>
+
+<section class="sec osc" id="asesores"><div class="w">
+  <h2 class="rv">El portal también trabaja por dentro</h2><p class="sub rv" style="margin-top:14px">Cada asesor entra con su cuenta y ve sus prospectos y sus visitas. Tu inventario se carga una vez y se actualiza solo.</p>
+  <div class="pan2"><div class="tb rv"><h3>Prospectos de hoy</h3><div><b>Familia Ortega</b><em>Nuevo</em><span>N-101 · crédito bancario</span><span>hace 12 min</span></div><div><b>Luis M.</b><em>Calificado</em><span>N-104 · contado</span><span>hace 1 h</span></div><div><b>Andrea P.</b><em>Visita hecha</em><span>N-112 · Infonavit</span><span>ayer</span></div></div>
+  <div class="tb rv" style="--i:1"><h3>Visitas agendadas</h3><div><b>N-110 Residencia Pedregal</b><em>11:00</em><span>Daniela Ferrer</span><span>mañana</span></div><div><b>N-106 Bosques del Lago</b><em>13:00</em><span>Rodrigo Salas</span><span>mañana</span></div><div><b>N-103 Lomas Verdes</b><em>17:00</em><span>Mariana Robles</span><span>jueves</span></div></div></div>
+</div></section>
+<footer class="pie2"><div class="w"><a class="logo" href="#">Nogal<small>Portal inmobiliario</small></a><p>Tipo de cambio de muestra: $18.50 por dólar. Mapa © OpenStreetMap.</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="nogal.js"></script>
+<script>
+const q=s=>document.querySelector(s),S={op:'',sav:false},MK={};let map;
+N.init({fav:true,calc:true,agenda:true,asist:true,onFav:()=>{q('#nf').textContent=N.fav.size;if(S.sav)ver()}});
+if(window.L){map=L.map('map',{zoomControl:true}).setView([19.475,-99.235],11);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(map);
+  P.forEach(p=>{MK[p.id]=L.marker(p.ll,{icon:L.divIcon({className:'',iconSize:[0,0],html:`<span class="pin${p.tag==='Exclusiva'?' r':''}" data-pin="${p.id}">${N.corto(p)}</span>`})}).addTo(map).on('click',()=>N.ficha(p.id))});
+  map.on('moveend',()=>{if(q('#mov').checked)ver()});
+}else document.body.classList.add('nomap');
+function ver(){const t=q('#tipo').value,r=+q('#rec').value,m=+q('#max').value,b=q('#bq').value.trim().toLowerCase(),bd=map&&q('#mov').checked&&q('#map').offsetWidth>0?map.getBounds():null;
+  const base=P.filter(p=>(!S.op||p.op===S.op)&&(!t||p.tipo===t)&&p.r>=r&&(!m||p.op==='Renta'||p.p<=m)&&(!b||(p.t+p.z+p.id).toLowerCase().includes(b))&&(!S.sav||N.fav.has(p.id)));
+  const l=base.filter(p=>!bd||bd.contains(p.ll));
+  N.pinta(q('#g'),l);q('#cta').textContent=l.length+(bd?' en esta zona del mapa':' propiedades');
+  if(map)P.forEach(p=>{const on=base.includes(p);on?MK[p.id].addTo(map):MK[p.id].remove()});pines()}
+function pines(){document.querySelectorAll('[data-pin]').forEach(e=>e.textContent=N.corto(P.find(p=>p.id===e.dataset.pin)))}
+function mercado(){const z={};P.filter(p=>p.op==='Venta').forEach(p=>{(z[p.z]=z[p.z]||[]).push(p.p/p.m)});const a=Object.entries(z).map(([k,v])=>[k,v.reduce((s,x)=>s+x,0)/v.length]).sort((x,y)=>y[1]-x[1]),mx=a[0][1];
+  q('#brs').innerHTML=a.map(([k,v])=>`<div class="br"><span>${k}</span><i style="width:${(v/mx*100).toFixed(0)}%"></i><b>${N.precio({op:'Venta'},v)}</b></div>`).join('')}
+ver();mercado();
+q('#op').onclick=e=>{const c=e.target.closest('.chip');if(!c)return;S.op=c.dataset.v;q('#op').querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));ver()};
+['tipo','rec','max','mov'].forEach(i=>q('#'+i).onchange=ver);q('#bq').oninput=ver;
+q('#cur').onclick=e=>{const c=e.target.closest('button');if(!c)return;N.cur=c.dataset.c;q('#cur').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===c));ver();pines();mercado()};
+q('#fv').onclick=()=>{S.sav=!S.sav;q('#fv').classList.toggle('on',S.sav);ver()};
+q('#vm').onclick=e=>{const c=e.target.closest('button');if(!c)return;q('#vm').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===c));q('#por').classList.toggle('mp',!!c.dataset.m);if(map)setTimeout(()=>{map.invalidateSize();ver()},80)};
+q('#g').addEventListener('mouseover',e=>{const c=e.target.closest('.card');document.querySelectorAll('.pin.hi').forEach(p=>p.classList.remove('hi'));if(c){const p=q(`[data-pin="${c.dataset.id}"]`);p&&p.classList.add('hi')}});
+q('#g').addEventListener('mouseleave',()=>document.querySelectorAll('.pin.hi').forEach(p=>p.classList.remove('hi')));
+</script>
+</body></html>

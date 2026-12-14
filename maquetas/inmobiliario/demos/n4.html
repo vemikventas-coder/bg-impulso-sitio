@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Nogal Bienes Raíces · muestra BG Escala</title>
+<link rel="stylesheet" href="nogal.css">
+<style>
+.cab{position:relative;background:#1b2a23;color:#fff;padding:clamp(70px,9vw,130px) 0 clamp(34px,4vw,56px);overflow:hidden}
+.cab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.cab .w{position:relative}
+.fil{position:sticky;top:64px;z-index:25;background:var(--h);padding:14px 0;box-shadow:0 1.5px 0 var(--h2)}
+.fil .w{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.fil select{padding:10px 34px 10px 14px;border:0;border-radius:999px;background:var(--h2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2316201b' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 13px center/10px;font-weight:700;font-size:14px;appearance:none;cursor:pointer}
+.cta{margin-left:auto;font-weight:800}
+.lim{background:none;border:0;font-weight:700;font-size:14px;text-decoration:underline;cursor:pointer}
+.mi b{background:#d9483b;color:#fff;border-radius:999px;padding:1px 8px;font-size:13px;margin-left:2px}
+@media(max-width:720px){.fil{top:58px;padding:10px 0}.fil .w{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%;padding:0 16px}.fil .w>*{flex:none}.cta{margin-left:0}}
+</style></head>
+<body>
+<header class="bar"><a class="logo" href="#">Nogal<small>Bienes Raíces</small></a>
+  <nav><button class="btn ch mi" id="mi">Mi lista <b id="nf">0</b></button></nav></header>
+<section class="cab"><img id="h" alt=""><div class="w"><h1>Encuentra tu propiedad</h1><p class="sub" style="color:#e6ebe6;margin-top:12px">Filtra por zona, precio y recámaras. Guarda las que te gusten y mándanos tu lista por WhatsApp.</p></div></section>
+<div class="fil"><div class="w">
+  <div class="chips" id="op"><button class="chip on" data-v="">Todas</button><button class="chip" data-v="Venta">Venta</button><button class="chip" data-v="Renta">Renta</button></div>
+  <select id="tipo" aria-label="Tipo"><option value="">Tipo</option><option>Casa</option><option>Departamento</option></select>
+  <select id="zona" aria-label="Zona"><option value="">Zona</option></select>
+  <select id="max" aria-label="Precio máximo"></select>
+  <select id="rec" aria-label="Recámaras"><option value="0">Recámaras</option><option value="2">2 o más</option><option value="3">3 o más</option><option value="4">4 o más</option></select>
+  <select id="ord" aria-label="Orden"><option value="">Orden: recientes</option><option value="a">Precio: menor a mayor</option><option value="d">Precio: mayor a menor</option><option value="m">Más metros</option></select>
+  <button class="lim" id="lim">Limpiar</button><span class="cta" id="cta"></span>
+</div></div>
+<section class="sec" style="padding-top:32px"><div class="w"><div class="grid" id="g"></div></div></section>
+<footer class="pie2"><div class="w"><a class="logo" href="#">Nogal<small>Bienes Raíces</small></a><p>Aviso de privacidad · Términos</p></div></footer>
+<script src="nogal.js"></script>
+<script>
+const q=s=>document.querySelector(s),S={op:''};q('#h').src=U('v40',1800,700);
+q('#zona').innerHTML+=[...new Set(P.map(p=>p.z))].sort().map(z=>`<option>${z}</option>`).join('');
+function tope(){q('#max').innerHTML='<option value="0">Precio máximo</option>'+(S.op==='Renta'?[30000,40000]:[6e6,10e6,20e6]).map(v=>`<option value="${v}">Hasta ${N.mx(v)}</option>`).join('')}
+function ver(){const t=q('#tipo').value,z=q('#zona').value,m=+q('#max').value,r=+q('#rec').value,o=q('#ord').value;
+  let l=P.filter(p=>(!S.op||p.op===S.op)&&(!t||p.tipo===t)&&(!z||p.z===z)&&p.r>=r&&(!m||(S.op==='Renta'?p.p<=m:p.op==='Renta'||p.p<=m)));
+  if(o==='a')l.sort((a,b)=>a.p-b.p);if(o==='d')l.sort((a,b)=>b.p-a.p);if(o==='m')l.sort((a,b)=>b.m-a.m);
+  N.pinta(q('#g'),l);q('#cta').textContent=l.length+(l.length===1?' propiedad':' propiedades')}
+N.init({fav:true,onFav:()=>q('#nf').textContent=N.fav.size});tope();ver();
+q('#op').onclick=e=>{const c=e.target.closest('.chip');if(!c)return;S.op=c.dataset.v;q('#op').querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));tope();ver()};
+['tipo','zona','max','rec','ord'].forEach(i=>q('#'+i).onchange=ver);
+q('#lim').onclick=()=>{S.op='';q('#op').querySelectorAll('.chip').forEach((x,i)=>x.classList.toggle('on',!i));['tipo','zona','rec','ord'].forEach(i=>q('#'+i).selectedIndex=0);tope();ver()};
+q('#mi').onclick=()=>{const l=P.filter(p=>N.fav.has(p.id));l.length?N.wa('Hola, me interesan estas propiedades:\n'+l.map(p=>`• ${p.id} ${p.t}, ${N.precio(p)}`).join('\n')+'\n¿Me dan informes?','Tu cliente manda su lista completa en un solo mensaje.'):N.wa('Toca el corazón de las propiedades que te gusten.','Con el corazón se arma la lista que llega por WhatsApp.')};
+</script>
+</body></html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Bosque Nogal · muestra del Piloto inmobiliario de BG</title>
+<link rel="stylesheet" href="nogal.css">
+<style>
+.pl2{display:grid;grid-template-columns:1.75fr 1fr;gap:22px;align-items:start;margin-top:26px}
+.plano{background:#1d3328;border-radius:18px;overflow:auto;scrollbar-width:thin}
+.plano svg{display:block;width:100%;height:auto}
+.lt{cursor:pointer;outline:none;transition:opacity .35s}
+.lt polygon{stroke:#e9e7d8;stroke-width:3;transition:fill .2s,stroke .2s}
+.lt[data-e=D] polygon{fill:#8cc79b}.lt[data-e=A] polygon{fill:#f0c453}.lt[data-e=V] polygon{fill:#dd9383}
+.lt:hover polygon,.lt:focus-visible polygon{stroke:#0f241c}
+.lt.sel polygon{stroke:#0f241c;stroke-width:5}
+.lt.off{opacity:.2}
+.lt text{font:800 15px Manrope,sans-serif;text-anchor:middle;fill:#0f241c;pointer-events:none}
+.ca{font:700 12px Manrope,sans-serif;text-anchor:middle;fill:#8d8873;letter-spacing:.08em}
+.mz{font:400 24px 'Instrument Serif',serif;text-anchor:middle;fill:#7c8a70}
+.pnl{position:sticky;top:84px;background:var(--h);color:var(--t);border-radius:18px;padding:22px;min-height:420px}
+.est{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--h2)}
+.pt{width:11px;height:11px;border-radius:50%;display:inline-block}
+.pnl h3{font-size:44px;margin:12px 0 2px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center;justify-content:space-between}
+.ctl label{display:flex;align-items:center;gap:12px;font-weight:700;font-size:14.5px} .ctl input{accent-color:var(--o);width:170px}
+.am3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px} .am3 figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#cfd3c8}
+.am3 img{width:100%;height:100%;min-height:300px;object-fit:cover} .am3 figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;color:#fff;font:400 26px/1.1 'Instrument Serif',serif;background:linear-gradient(transparent,rgba(8,16,12,.8))}
+@media(max-width:860px){.pl2{grid-template-columns:1fr}.plano svg{min-width:660px}.pnl{position:static;min-height:0}.am3{grid-template-columns:1fr}.am3 img{min-height:220px}}
+</style></head>
+<body>
+<header class="bar tr"><a class="logo" href="#">Bosque Nogal<small>Lotes residenciales</small></a><nav class="oc"><a href="#plano">Plano</a><a href="#amenidades">Amenidades</a><a class="btn ch" href="#plano">Ver disponibilidad</a></nav></header>
+<section class="hero"><img id="h" alt="Vista aérea de un fraccionamiento rodeado de bosque"><div class="w">
+  <h1>Bosque Nogal</h1><p>Veinte lotes residenciales entre árboles, en Lago de Guadalupe. <span id="dsd"></span></p>
+  <div class="acc"><a class="btn" href="#plano">Elegir mi lote</a><button class="btn gh" data-wa="Hola, quiero visitar Bosque Nogal. ¿Qué días hay recorridos?">Agendar recorrido</button></div>
+</div></section>
+
+<section class="sec osc" id="plano"><div class="w">
+  <h2 class="rv">Elige tu lote en el plano</h2>
+  <p class="sub rv" style="margin:14px 0 24px">Toca cualquier lote para ver su medida, su precio y si sigue disponible.</p>
+  <div class="ctl rv"><div class="chips" id="fe"></div><label>Mi presupuesto <input type="range" id="pre" aria-label="Presupuesto máximo"><b id="prv"></b></label></div>
+  <div class="pl2"><div class="plano" id="pln"></div><aside class="pnl" id="pnl" aria-live="polite"></aside></div>
+</div></section>
+
+<section class="sec" id="amenidades"><div class="w">
+  <h2 class="rv" style="margin-bottom:28px">Lo que comparten los veinte</h2>
+  <div class="am3"><figure class="rv"><img id="a1" loading="lazy" alt="Terraza con fogatero junto a la alberca"><figcaption>Casa club con alberca y fogatero</figcaption></figure><figure class="rv" style="--i:1"><img id="a2" loading="lazy" alt="Bosque visto desde el aire"><figcaption>Dos hectáreas de bosque</figcaption></figure><figure class="rv" style="--i:2"><img id="a3" loading="lazy" alt="Casa moderna de concreto y madera entre árboles"><figcaption>Construye a tu ritmo</figcaption></figure></div>
+</div></section>
+<footer class="pie2"><div class="w"><div><a class="logo" href="#">Bosque Nogal<small>Un desarrollo de Nogal Bienes Raíces</small></a><p style="margin-top:14px">Precios y disponibilidad de muestra. Las imágenes son ilustrativas.</p></div><button class="btn wa" data-wa="Hola, quiero informes de Bosque Nogal.">Pedir informes</button></div></footer>
+<script src="nogal.js"></script>
+<script>
+const q=s=>document.querySelector(s);q('#h').src=U('v42',2200,1400);q('#a1').src=U('e8',1100,800);q('#a2').src=U('v43',800,800);q('#a3').src=U('e16',800,800);
+const E={D:['Disponible','#8cc79b'],A:['Apartado','#f0c453'],V:['Vendido','#dd9383']},ST={M1:'VVADDD',M2:'DADDVD',M3:'VDDAD',M4:'ADV'},
+ B={M1:[[84,126],[446,104],[446,296],[84,296],'sur'],M2:[[554,104],[916,142],[916,296],[554,296],'sur'],M3:[[84,368],[446,368],[446,554],[92,560],'norte'],M4:[[554,368],[770,368],[770,550],[554,553],'norte']},
+ L=[],lp=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];
+for(const m in B){const [TL,TR,BR,BL,fr]=B[m],n=ST[m].length;for(let i=0;i<n;i++){const g=[lp(TL,TR,i/n),lp(TL,TR,(i+1)/n),lp(BL,BR,(i+1)/n),lp(BL,BR,i/n)];let a=0;g.forEach((p,j)=>{const r=g[(j+1)%4];a+=p[0]*r[1]-r[0]*p[1]});
+  const m2=Math.round(Math.abs(a)/2*.02),w=(g[1][0]-g[0][0])*.1414,ppm=6900+(m==='M4'?600:0)+(i===0||i===n-1?300:0);
+  L.push({id:m+'-'+String(i+1).padStart(2,'0'),g,m2,fr:w.toFixed(1),fo:(m2/w).toFixed(1),ori:fr,ppm,p:Math.round(m2*ppm/1000)*1000,e:ST[m][i],c:[(g[0][0]+g[2][0])/2,(g[0][1]+g[2][1])/2]})}}
+let sd=7,tr='';const R=()=>(sd=sd*16807%2147483647)/2147483647;
+for(let i=0;i<460;i++){const x=R()*1000,y=R()*660,r=8+R()*9;if(x>46&&x<960&&y>50&&y<620)continue;tr+=`<circle cx="${x|0}" cy="${y|0}" r="${r|0}" fill="${['#27463a','#2f5444','#234034'][i%3]}"/>`}
+q('#pln').innerHTML=`<svg viewBox="0 0 1000 660" role="group" aria-label="Plano de lotes de Bosque Nogal">
+<rect width="1000" height="660" fill="#1d3328"/>${tr}
+<path d="M70 100Q62 80 92 78L470 60 920 102Q950 106 950 138L944 562Q942 592 910 593L122 606Q84 607 80 572Z" fill="#e9e7d8"/>
+<g stroke="#d2cdbd" fill="none"><path d="M500 660V112" stroke-width="64"/><path d="M68 332H948" stroke-width="56"/></g>
+<circle cx="500" cy="112" r="44" fill="#d2cdbd"/><circle cx="500" cy="332" r="50" fill="#d2cdbd"/>
+<path d="M500 640V392M500 272V160M92 332H444M556 332H930" stroke="#f4f2ec" stroke-width="2" stroke-dasharray="10 12" fill="none"/>
+<circle cx="500" cy="332" r="27" fill="#8fb596"/><circle cx="500" cy="332" r="11" fill="#2f5444"/><circle cx="500" cy="112" r="17" fill="#8fb596"/>
+<rect x="786" y="372" width="146" height="180" rx="14" fill="#cfe0c8"/><rect x="800" y="386" width="118" height="56" rx="6" fill="#c9a45c"/><rect x="806" y="456" width="80" height="36" rx="12" fill="#6fb7c9"/>
+${[[904,470],[914,496],[816,520],[846,530],[880,522],[908,530]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="#5d9270"/>`).join('')}
+<text class="ca" x="859" y="419" style="fill:#17140c">CASA CLUB</text>
+<rect x="474" y="614" width="52" height="16" rx="4" fill="#0f241c"/><text class="ca" x="570" y="627" style="fill:#f4f2ec">ACCESO</text>
+<text class="ca" x="268" y="336">PASEO DEL BOSQUE</text><text class="ca" transform="translate(504 216) rotate(-90)">AV. DEL NOGAL</text>
+<text class="mz" x="265" y="98">Manzana 1</text><text class="mz" x="735" y="103">Manzana 2</text><text class="mz" x="268" y="586">Manzana 3</text><text class="mz" x="662" y="580">Manzana 4</text>
+<g transform="translate(966 34)"><path d="M0-20 9 10 0 4-9 10Z" fill="#f4f2ec"/><text class="ca" y="28" style="fill:#f4f2ec">N</text></g>
+${L.map(l=>`<g class="lt" data-id="${l.id}" data-e="${l.e}" tabindex="0" role="button" aria-label="Lote ${l.id}, ${E[l.e][0]}, ${l.m2} metros cuadrados"><polygon points="${l.g.map(p=>p.map(v=>v.toFixed(1)).join(',')).join(' ')}"/><text x="${l.c[0].toFixed(0)}" y="${(l.c[1]+5).toFixed(0)}">${l.id.slice(3)}</text></g>`).join('')}</svg>`;
+const dis=L.filter(l=>l.e==='D'),mn=Math.min(...dis.map(l=>l.p)),mxp=Math.max(...L.map(l=>l.p)),pre=q('#pre');let fe='';
+q('#dsd').textContent='Desde '+N.mx(mn)+'.';
+q('#fe').innerHTML=`<button class="chip on" data-v="">Todos · ${L.length}</button>`+Object.keys(E).map(k=>`<button class="chip" data-v="${k}"><i class="pt" style="background:${E[k][1]}"></i> ${E[k][0]}s · ${L.filter(l=>l.e===k).length}</button>`).join('');
+pre.min=Math.floor(mn/5e4)*5e4;pre.max=Math.ceil(mxp/5e4)*5e4;pre.step=5e4;pre.value=pre.max;
+function fil(){q('#prv').textContent='hasta '+N.mx(pre.value);document.querySelectorAll('.lt').forEach(g=>{const l=L.find(x=>x.id===g.dataset.id);g.classList.toggle('off',(fe&&l.e!==fe)||l.p>+pre.value)})}
+function res(){q('#pnl').innerHTML=`<span class="est">Bosque Nogal</span><h3>${dis.length} lotes disponibles</h3><p class="zo">de ${L.length} en total</p><div style="margin:18px 0"><div class="fila"><span>Superficies</span><b>${Math.min(...L.map(l=>l.m2))} a ${Math.max(...L.map(l=>l.m2))} m²</b></div><div class="fila"><span>Precios</span><b>${N.mx(mn)} a ${N.mx(mxp)}</b></div><div class="fila"><span>Enganche</span><b>20 %</b></div><div class="fila"><span>Plazo sin intereses</span><b>24 meses</b></div></div><p class="nota">Toca un lote del plano para ver su ficha. El color indica su estado.</p>`}
+function sel(id){const l=L.find(x=>x.id===id),en=l.p*.2;document.querySelectorAll('.lt').forEach(g=>{const s=g.dataset.id===id;g.classList.toggle('sel',s);if(s)g.parentNode.appendChild(g)});
+  q('#pnl').innerHTML=`<span class="est"><i class="pt" style="background:${E[l.e][1]}"></i>${E[l.e][0]}</span><h3>Lote ${l.id}</h3><p class="zo">Manzana ${l.id[1]}, frente al ${l.ori}</p>
+  <div class="dat" style="grid-template-columns:1fr 1fr"><div><b>${l.m2} m²</b><span>Superficie</span></div><div><b>${l.fr} × ${l.fo} m</b><span>Frente por fondo</span></div></div>
+  ${l.e==='V'?`<p style="margin-bottom:16px">Este lote ya se vendió. Hay ${dis.length} disponibles con medidas parecidas.</p><button class="btn os" style="width:100%" id="vd">Ver los disponibles</button>`:
+  `<div class="gr">${N.mx(l.p)}</div><div style="margin:10px 0 16px"><div class="fila"><span>Precio por m²</span><b>${N.mx(l.ppm)}</b></div><div class="fila"><span>Enganche del 20 %</span><b>${N.mx(en)}</b></div><div class="fila"><span>24 mensualidades de</span><b>${N.mx((l.p-en)/24)}</b></div></div>
+  ${l.e==='D'?`<button class="btn wa" style="width:100%" data-wa="Hola, me interesa el lote ${l.id} de Bosque Nogal (${l.m2} m², ${N.mx(l.p)}). Quiero agendar una visita.">${IC.wa}Solicitar visita</button>`:`<p class="nota" style="margin-bottom:12px">Está apartado por otro cliente. Si se libera, te avisamos primero.</p><button class="btn os" style="width:100%" data-wa="Hola, avísenme si se libera el lote ${l.id} de Bosque Nogal.">Avísenme si se libera</button>`}`}`;
+  const v=q('#vd');if(v)v.onclick=()=>q('#fe [data-v=D]').click()}
+N.init();res();fil();
+q('#fe').onclick=e=>{const c=e.target.closest('.chip');if(!c)return;fe=c.dataset.v;q('#fe').querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));fil()};
+pre.oninput=fil;
+q('#pln').addEventListener('click',e=>{const g=e.target.closest('.lt');if(g)sel(g.dataset.id)});
+q('#pln').addEventListener('keydown',e=>{const g=e.target.closest('.lt');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sel(g.dataset.id)}});
+</script>
+</body></html>
