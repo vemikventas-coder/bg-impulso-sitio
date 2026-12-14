@@ -31,6 +31,7 @@ font-family:"OH Barlow",system-ui,sans-serif;font-weight:500;font-size:17px;line
 #oh-app *,#oh-app *::before,#oh-app *::after{box-sizing:border-box}
 #oh-app ::selection{background:var(--pintura);color:var(--negro)}
 #oh-app :is(h1,h2,h3,p,ol,ul,dl,dd,figure,fieldset,legend,pre){margin:0;padding:0}
+#oh-app :is(h1,h2,h3,p,dt,dd,legend,summary,label){color:inherit;font-family:inherit;text-transform:none}
 #oh-app ul,#oh-app ol{list-style:none}
 #oh-app a{color:inherit}
 #oh-app img{display:block;max-width:100%;height:auto}
